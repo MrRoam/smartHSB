@@ -12,9 +12,6 @@
 .gold-detail dd{margin:5px 0 0;font-weight:600}.gold-quote dd{font:600 clamp(21px,3vw,36px) monospace;color:#115954}
 .gold-block{padding-block:clamp(32px,5vw,62px);border-bottom:1px solid #dce8e6}
 .gold-detail .note-label{font-size:13px;color:#536770}
-.gold-chart{background:linear-gradient(135deg,#f0f8f7,#f9fbff);margin:18px 0 0;padding:clamp(16px,3vw,32px);border-radius:18px}
-.gold-chart svg{width:100%;height:clamp(125px,20vw,220px);display:block}
-.gold-ticks{display:flex;justify-content:space-between;color:#526771;font:13px monospace}
 .gold-specs{gap:0 24px}.gold-specs div{border-bottom:1px solid #dce8e6;padding:14px 0}
 .gold-inputs{display:grid;gap:12px}
 .gold-inputs label{display:grid;gap:5px}
@@ -25,3 +22,29 @@
 .gold-detail a:not(.metal-account a){text-decoration:underline;text-underline-offset:3px}
 .gold-detail .metal-account{margin-top:24px}
 @media(max-width:700px){.gold-head,.gold-pair,.gold-lines,.gold-related{grid-template-columns:1fr}.gold-specs{gap:0 12px}.gold-block{padding-block:32px}}
+
+.gold-detail .metal-intro{padding-bottom:32px}
+.gold-head{gap:clamp(24px,5vw,80px)}
+.asset-tag{display:flex;align-items:center;gap:12px}.asset-tag b{font:700 22px Georgia,serif;color:#6b4c16;background:linear-gradient(125deg,#fff6d2,#dfbe78);padding:9px;border-radius:10px}
+.gold-head h1 small{font:500 clamp(18px,2vw,28px) monospace;color:#49646a}
+.last-price{display:block;font:600 clamp(42px,6vw,76px)/1.12 Arial,sans-serif;letter-spacing:-.045em;color:#123a40;font-variant-numeric:tabular-nums}
+.change b,.trade-case dd{color:#006b52}.quote-row,.section-top,.gold-trust,.trust-logos{display:flex;align-items:center;justify-content:space-between;gap:14px}
+.gold-quote{box-shadow:0 16px 45px #1d575b12}.gold-quote dl{border-block:1px solid #d9e7e5;padding-block:14px}
+.gold-quote dd{font-size:clamp(18px,2.4vw,32px)}.quote-row small,.extrema{font-size:12px;color:#48606a}
+.extrema{margin-top:16px}.range-rule{height:4px;border-radius:4px;background:#d7e7e3;position:relative;margin:8px 0 22px}.range-rule::after{content:"";position:absolute;left:82.34%;top:-3px;background:#087967;width:4px;height:10px}
+.sentiment{display:flex;margin-top:8px;overflow:hidden;border-radius:6px;color:white;font-size:12px;font-weight:650}.sentiment span{padding:6px 8px;white-space:nowrap}.sentiment span:first-child{width:68%;background:#167765}.sentiment span:last-child{width:32%;background:#9e424e;text-align:right}
+.gold-trust{margin-top:32px;padding-top:20px;border-top:1px solid #bedbd1;color:#385963;font-size:13px;flex-wrap:wrap;justify-content:flex-start}
+.trust-logos img{width:62px;height:32px;object-fit:contain}.gold-trust a{margin-left:auto}
+.periods,.plans{display:flex;gap:4px;flex-wrap:wrap}.periods button,.plans button{padding:9px 15px;min-height:44px;border:1px solid #c8dada;border-radius:8px;background:#fff;color:#29515b;font:inherit;cursor:pointer}
+.gold-detail button[aria-pressed=true]{background:#124951;border-color:#124951;color:white}
+.candle-panel{background:#102a39;color:#f0fafb;border-radius:18px;margin:18px 0 0;padding:clamp(14px,3vw,32px);font-variant-numeric:tabular-nums}
+.candle-panel figcaption{font-size:13px;color:#bed1d8}.candle-panel figcaption b{color:#fff;font-size:20px}
+#ohlc{min-height:48px;margin:14px 0;color:#dbedf0;font:14px/1.7 monospace}
+.plot-row{display:grid;grid-template-columns:minmax(0,1fr) 58px;gap:10px}.plot-row svg{width:100%;height:clamp(160px,22vw,275px);cursor:crosshair}
+#price-axis,#time-axis{display:flex;justify-content:space-between;color:#b9cdd4;font:11px monospace}#price-axis{flex-direction:column}#time-axis{margin:8px 68px 0 0}
+.gold-detail .scrub{display:flex;align-items:center;gap:14px;margin-top:18px;color:#c5dbde;font-size:12px}.scrub input{accent-color:#62ddbe;width:min(210px,60%)}
+.plans{margin-block:20px 6px}.plans small{display:block}.plan-sheet dl{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0 18px;background:#f0f7f6;padding:14px 22px;border-radius:12px;margin:0 0 14px}.plan-sheet dl div{padding:12px 0}
+.trade-case{background:#f3f8f7;padding:20px}.trade-case dl div{display:flex;justify-content:space-between;align-items:center;padding:6px 0}.trade-case dl div:last-child dd{color:#9d4050}
+#trend{scroll-margin-top:90px}
+@media(max-width:800px){.section-top{align-items:flex-start;flex-direction:column}.plan-sheet dl{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.gold-trust a{margin-left:0}.gold-quote{padding:18px}.plans button,.periods button{padding-inline:9px}#time-axis{font-size:10px;gap:4px}.gold-detail .metal-intro{padding-top:112px}}
