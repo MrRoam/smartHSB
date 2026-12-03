@@ -1,8 +1,9 @@
 .metals-page{color:#152c39;background:#fff}
 .metal-wrap{width:min(1080px,calc(100% - 40px));margin-inline:auto}
-.metal-intro{padding:140px 0 58px;background:radial-gradient(ellipse at 87% 6%,#c6f3dd,transparent 53%),linear-gradient(115deg,#ecf3ff,#e8f9f5)}
+.internal-site[data-page] .metal-intro{padding:140px 0 58px}
+.metal-intro>.metal-wrap{position:relative;z-index:1}
 .metal-intro nav{font-size:13px;color:#465e67}
-.metal-intro h1{font-size:clamp(38px,6vw,72px);line-height:1.15;margin:34px 0 18px}
+.internal-site[data-page] .metal-intro h1{font-size:clamp(38px,6vw,72px);line-height:1.15;margin:34px 0 18px}
 .metals-page p{line-height:1.85;color:#475b63}
 .metal-jump,.metal-guide>a{display:inline-block;margin-top:20px;color:#056a65;font-weight:600}
 .metal-list{padding:54px 0 30px;scroll-margin-top:90px}
@@ -13,7 +14,7 @@
 .metal-grid p{grid-column:1/-1;margin:0}.element{position:relative;padding:24px 6px 8px;text-align:center;font:38px Georgia,serif;border-radius:10px}
 .element small{position:absolute;top:8px;left:9px;font:12px monospace}.gold{background:linear-gradient(135deg,#fff2cb,#e2c176);color:#674810}.silver{background:linear-gradient(135deg,#f4f9fc,#becbd4);color:#394d5c}
 .metal-guide{padding:32px 0 72px}.metal-guide details{border-top:1px solid #d9e4e5;padding:18px 0}.metal-guide summary{cursor:pointer;font-weight:600}.metal-guide p{margin:12px 0 0}
-@media(max-width:650px){.metal-grid{grid-template-columns:1fr}.metal-intro{padding:112px 0 36px}.metal-grid article{padding:20px}.metal-list{padding-top:36px}}
+@media(max-width:650px){.metal-grid{grid-template-columns:1fr}.internal-site[data-page] .metal-intro{padding:112px 0 36px}.metal-grid article{padding:20px}.metal-list{padding-top:36px}}
 
 .metal-benefits{margin-top:24px;padding:60px 0;background:#f2f8f8}
 .metal-benefit-grid,.metal-steps ol{display:grid;gap:16px}
