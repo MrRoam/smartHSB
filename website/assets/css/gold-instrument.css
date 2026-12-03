@@ -1,0 +1,27 @@
+.gold-detail{color:#172e39;background:white}
+.gold-detail h2{font-size:clamp(24px,3vw,34px);margin:0 0 18px}
+.gold-detail h3{font-size:18px;margin:0 0 8px}
+.gold-detail p{line-height:1.8;color:#48606a;margin:6px 0 12px}
+.gold-detail .metal-intro h1{margin:12px 0;font-variant-numeric:tabular-nums}
+.gold-head,.gold-pair,.gold-related{display:grid;grid-template-columns:1fr 1fr;align-items:start;gap:clamp(20px,4vw,56px)}
+.gold-head{align-items:center;margin-top:28px}
+.gold-symbol{font:500 20px monospace;color:#70551b}
+.gold-quote,.gold-result{border-radius:18px;padding:clamp(20px,3vw,36px);background:#fff;border:1px solid #c9dfda}
+.gold-quote dl,.gold-specs{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin:14px 0}
+.gold-detail dt,.gold-detail label{font-size:14px;color:#48606a}
+.gold-detail dd{margin:5px 0 0;font-weight:600}.gold-quote dd{font:600 clamp(21px,3vw,36px) monospace;color:#115954}
+.gold-block{padding-block:clamp(32px,5vw,62px);border-bottom:1px solid #dce8e6}
+.gold-detail .note-label{font-size:13px;color:#536770}
+.gold-chart{background:linear-gradient(135deg,#f0f8f7,#f9fbff);margin:18px 0 0;padding:clamp(16px,3vw,32px);border-radius:18px}
+.gold-chart svg{width:100%;height:clamp(125px,20vw,220px);display:block}
+.gold-ticks{display:flex;justify-content:space-between;color:#526771;font:13px monospace}
+.gold-specs{gap:0 24px}.gold-specs div{border-bottom:1px solid #dce8e6;padding:14px 0}
+.gold-inputs{display:grid;gap:12px}
+.gold-inputs label{display:grid;gap:5px}
+.gold-inputs input,.gold-inputs select{width:100%;padding:10px 12px;border:1px solid #9ab5b1;border-radius:8px;background:white;color:#152d36;font:inherit;min-height:44px}
+.gold-result{background:#edf8f5;align-self:stretch}.gold-result output{display:block;font:600 clamp(24px,3vw,36px) monospace;color:#115954;overflow-wrap:anywhere;margin:4px 0 12px}
+.gold-lines{display:grid;grid-template-columns:1fr 1fr;gap:20px 38px}
+.gold-lines article,.gold-related article{border-top:2px solid #bcdad4;padding-top:15px}
+.gold-detail a:not(.metal-account a){text-decoration:underline;text-underline-offset:3px}
+.gold-detail .metal-account{margin-top:24px}
+@media(max-width:700px){.gold-head,.gold-pair,.gold-lines,.gold-related{grid-template-columns:1fr}.gold-specs{gap:0 12px}.gold-block{padding-block:32px}}
