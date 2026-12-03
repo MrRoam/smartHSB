@@ -269,3 +269,10 @@
 - 改动：xauusd.html 与 xagusd.html 各 3 处（Micro/Standard/Premium 三面板）`<dt>示例价格步长</dt><dd>0.01 美元</dd>` → `<dt>步长</dt><dd>0.01</dd>`。纯 HTML 文案，CSS/JS 与缓存版本无变化。
 - 验证：旧字段 0 残留、新字段各页 3 处；回归测试全部通过；git diff --check 通过。
 - 状态：本地存档未推送。
+
+## 2026-12-03 · Bank Indonesia 徽标浅底适配
+
+- 问题：金银详情页监管条（.gold-trust，浅色背景）使用 bank_indonesia_dark.svg，其文字为白色（fil-text: #FFFFFF），「BANK INDONESIA」在浅底上不可见。
+- 方案：新建浅底变体 assets/img/regulators/bank_indonesia_light.svg（仅 .fil-text 改 #18265C，圆徽与描边不变）；xauusd.html 与 xagusd.html 监管条引用改为浅底版。index.html 徽章条背景 #02030b 深色，继续用 dark 版，不受影响。about.html/licenses.html 用 bank_indonesia.png 未动。
+- 验证：引用范围核对（light 仅金银两页、dark 仅 index）；回归 28/28；git diff --check 通过；Chrome 截图确认文字深蓝清晰可读。
+- 状态：本地存档未推送。
