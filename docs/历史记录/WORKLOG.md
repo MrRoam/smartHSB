@@ -168,3 +168,16 @@
 - 实现：xauusd.html 两处——`.change` 段删除「　24 小时涨跌」，保留 ▲ 涨跌值；报价卡 extrema 行「24h 最低」→「最低」。纯文案改动，CSS/JS 无变化。
 - 验证：grep 零残留；保留项完整（▲ 32.50（1.24%）、最低 2,618.50）；回归测试 28/28；git diff --check 通过；Chrome 截图确认排版正常。
 - 状态：仅本地存档未推送。
+
+## 2026-12-03 · 新增白银详情页 xagusd.html（参照 xauusd.html）
+
+- 目标：用户要求参照黄金详情页生成白银详情页，设计风格一致，内容以白银为主题。
+- 事实基线（不编造）：XAG/USD 合约规格取自 products.html / learn-terms.html——5,000 金衡盎司 / 手、示例价格步长 0.01 美元、每手每 0.01 波动 $50（0.01 手 = 50 盎司、点值 $0.50）；保证金分档注明「XAG/USD 以平台显示为准」；账户三档（入金/佣金/点差/杠杆）与黄金页一致（账户属性）。白银价格为示例数据，与黄金页同口径。
+- 新增文件（不改动黄金页任何资源）：
+  - website/xagusd.html：HERO（Ag 银色徽章、31.25、▲ 0.42（1.36%）、Bid 31.25/Ask 31.28、价差 0.03、最低 30.42/最高 31.58、做多 64%/做空 36%）、监管条、K 线图（#silver-history 4 周期×24 根示例数据，收盘与 HERO 联动）、白银合约规格三档、保证金计算器（#silver-*）、交易案例（0.10 手 = 500 盎司，±$250）、驱动因素四条（美元/工业需求/金银比/供给回收）、相关文章与关联品种（黄金/原油）、FAQ 5 条、CTA。canonical/og 为 smarthsb.co.id/xagusd.html。
+  - assets/js/silver-chart.js（74ade1a7df）：#silver-history、aria-label 白银，其余逻辑同 gold-chart.js。
+  - assets/js/silver-calculator.js（33dd0b61a4）：#silver-*、oz = lots × 5000（与黄金 100 区别的唯一规格差异）、点值 oz × 0.01。
+  - assets/css/silver-instrument.css（bd5f7a0f12）：data-page="xagusd" 差异覆盖——Ag 银色徽章（与 .element.silver 同渐变）、range-rule::after 71.55%（(31.25−30.42)/(31.58−30.42)）、持仓条 64%/36%。
+- 关联改动：precious-metals.html 白银卡片加 metal-jump「查看白银详情 ↗」（对齐黄金卡片）；sitemap.xml 增 xagusd.html 条目。
+- 验证：HTML 标签配对校验通过；回归测试 28/28；git diff --check 通过；Chrome 截图确认 HERO/图表/规格/计算器/驱动/FAQ/CTA 与黄金页同风格、无遗留黄金文案；计算器默认 0.10 手 @31.25 → 保证金 $78.13、名义 $15,625（500 盎司）、点值 $5.00，切 1:400 → $39.06；K 线 1H/1W 切换正常；黄金页回归无影响（保证金 $132.72、图表正常）；390px 移动端无横向溢出（scrollW=375），页脚 store-btn 内部裁切为全站既有行为（黄金页相同）。
+- 状态：仅本地存档未推送。

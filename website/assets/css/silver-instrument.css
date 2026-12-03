@@ -1,0 +1,6 @@
+/* 白银详情页（xagusd.html）差异样式：整体复用 gold-instrument.css，
+   仅覆盖黄金页专属的品种视觉（Au 金色徽章 → Ag 银色、区间刻度位置、持仓占比宽度）。 */
+.internal-site[data-page="xagusd"] .asset-tag b{color:#394d5c;background:linear-gradient(135deg,#f4f9fc,#becbd4)}
+.internal-site[data-page="xagusd"] .range-rule::after{left:71.55%}
+.internal-site[data-page="xagusd"] .sentiment span:first-child{width:64%}
+.internal-site[data-page="xagusd"] .sentiment span:last-child{width:36%}
