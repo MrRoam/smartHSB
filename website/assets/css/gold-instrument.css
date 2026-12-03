@@ -1,5 +1,5 @@
 .gold-detail{color:#172e39;background:white}
-.gold-detail h2{font-size:clamp(24px,3vw,34px);margin:0 0 18px}
+.gold-detail h2:where(:not(.sec-title)){font-size:clamp(24px,3vw,34px);margin:0 0 18px}
 .gold-detail h3{font-size:18px;margin:0 0 8px}
 .gold-detail p{line-height:1.8;color:#48606a;margin:6px 0 12px}
 .gold-detail .metal-intro h1{margin:12px 0;font-variant-numeric:tabular-nums}
