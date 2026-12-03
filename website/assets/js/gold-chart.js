@@ -24,7 +24,7 @@
     }).join('') + '<path class="crosshair" d="M0 0v210" stroke="#daeaf1" stroke-dasharray="3 5" opacity=".65"/>';
     document.querySelector('#price-axis').innerHTML = [0,1,2,3].map(i => '<span>'+price.format(high-(high-low)*i/3)+'</span>').join('');
     document.querySelector('#time-axis').innerHTML = [0,12,23].map(i => '<span>'+bars[i][0]+'</span>').join('');
-    chart.setAttribute('aria-label', period + ' 黄金示例 K 线，价格单位为美元每金衡盎司');
+    chart.setAttribute('aria-label', period + ' 黄金 K 线，价格单位为美元每金衡盎司');
     selectBar(bars.length - 1);
   }
   slider.addEventListener('input', () => selectBar(Number(slider.value)));

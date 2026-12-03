@@ -126,3 +126,11 @@
 - 版本：gold-instrument.css → b16c9aed43，xauusd.html 引用同步。
 - 验证：回归测试 28/28；git diff --check 通过；Chrome headless 截图确认标题字号、位置与其他章节 h2 一致，无 04 编号。
 - 状态：仅本地存档未推送。
+
+## 2026-12-03 · 黄金详情页清除示例/非实时标注
+
+- 目标：HERO 区将接入后台实时数据，用户要求去掉「示例卖出价」「示例快照 · 非实时」「示例占比」，并同步清除图表区与页脚对应标注。
+- 实现：xauusd.html 价格说明改为「卖出价 · 美元 / 金衡盎司」；删除报价卡「示例快照 · 非实时」「示例占比」两处 small；图表 figcaption 去「· 示例行情」、svg aria-label 去「示例」；gold-chart.js 的 aria-label 同步去「示例」。页脚「本页界面、价格及图表为展示示例，不提供实时行情，也不构成投资建议」改为「本页信息不构成投资建议」，保留合规声明。计价单位、价格性质及 meta 描述中的「示例报价」SEO 文案保留。
+- 版本：gold-chart.js → 838c4f7bcb，xauusd.html 引用同步；gold-instrument.css 保持 b16c9aed43。
+- 验证：目标标注 grep 0 残留、保留项齐全；回归测试 28/28；git diff --check 通过；Chrome headless 截图确认 HERO 排版正常。
+- 状态：仅本地存档未推送。
