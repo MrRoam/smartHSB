@@ -35,6 +35,23 @@
 .element small{position:absolute;top:8px;left:9px;font:12px monospace}.gold{background:linear-gradient(135deg,#fff2cb,#e2c176);color:#674810}.silver{background:linear-gradient(135deg,#f4f9fc,#becbd4);color:#394d5c}
 .metal-guide{padding:32px 0 72px}.metal-guide details{border-top:1px solid #d9e4e5;padding:18px 0}.metal-guide summary{cursor:pointer;font-weight:600}.metal-guide p{margin:12px 0 0}
 @media(max-width:650px){.metal-grid{grid-template-columns:1fr}.metal-intro{padding:112px 0 36px}.metal-grid article{padding:20px}.metal-list{padding-top:36px}}
+
+.metal-benefits{margin-top:24px;padding:60px 0;background:#f2f8f8}
+.metal-benefit-grid,.metal-steps ol{display:grid;gap:16px}
+.metal-benefit-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+.metal-benefit-grid article{display:flex;flex-direction:column;align-items:flex-start;background:white;border:1px solid #d9e4e5;border-radius:16px;padding:26px}
+.metal-benefit-grid svg{color:#137875;margin-bottom:18px}
+.metal-benefit-grid h3,.metal-steps h3{margin:0;font-size:20px}
+.metal-benefit-grid p,.metal-steps p{margin:10px 0 16px}
+.metal-benefit-grid a{margin-top:auto;color:#056a65;font-weight:600}
+.metal-steps{padding:64px 0 30px}
+.metal-steps ol{grid-template-columns:repeat(4,minmax(0,1fr));margin:0;padding:0;list-style:none;counter-reset:step}
+.metal-steps li{counter-increment:step;border-top:2px solid #9dcfc8;padding:18px 8px 0 0}
+.metal-steps li::before{content:counter(step,decimal-leading-zero);display:block;color:#086c68;font:500 22px monospace;margin-bottom:16px}
+.metal-account{display:flex;align-items:center;justify-content:space-between;gap:24px;margin-bottom:64px;padding:clamp(24px,4vw,54px);border:1px solid #d3e4de;border-radius:18px;background:linear-gradient(110deg,#eaf1ff,#e3faf1 72%,#f1f9e7)}
+.metal-account h2{margin-bottom:12px}.metal-account p{margin:0}.metal-account a{display:inline-block;color:white;background:linear-gradient(105deg,#205cc7,#007554);border-radius:40px;padding:14px 24px;white-space:nowrap}
+@media(max-width:850px){.metal-benefit-grid,.metal-steps ol{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.metal-benefit-grid,.metal-steps ol{grid-template-columns:1fr}.metal-account{align-items:flex-start;flex-direction:column}.metal-benefits,.metal-steps{padding-block:36px}}
 </style></head>
 <body class="internal-site page-metals" data-page="precious-metals"><a class="skip-link" href="#main">跳转到主要内容</a>
 <header class="site-header" id="header"><div class="container nav-inner">
@@ -69,10 +86,26 @@
 <article><div class="element gold" aria-hidden="true"><small>79</small>Au</div><div><h3>现货黄金</h3><strong>XAU/USD</strong></div><p>黄金以金衡盎司计价。美元走势、利率预期和避险需求是观察黄金市场的常见线索。</p></article>
 <article><div class="element silver" aria-hidden="true"><small>47</small>Ag</div><div><h3>现货白银</h3><strong>XAG/USD</strong></div><p>白银兼具贵金属和工业原料属性。除美元走势外，电子制造、光伏等行业的用银需求也值得关注。</p></article>
 </div></section>
-<section class="metal-wrap metal-guide"><h2>了解贵金属交易</h2>
+<section class="metal-benefits"><div class="metal-wrap"><h2>为什么选择 SmartHSB 交易贵金属？</h2><div class="metal-benefit-grid">
+<article><svg aria-hidden="true" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h16v13H4z M4 10h16 M7 15h4"/></svg><h3>交易成本</h3><p>比较不同账户的点差和佣金，了解一笔黄金或白银交易涉及哪些费用。</p><a href="account-types.html">比较账户费用 ↗</a></article>
+<article><svg aria-hidden="true" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 3v18 M3 8h4v7H3z M13 2v16 M11 5h4v6h-4z M20 9v12"/></svg><h3>行情与下单</h3><p>在交易平台查看买价和卖价，选定品种与手数，再核对订单。</p><a href="tutorial-trade.html">查看交易教程 ↗</a></article>
+<article><svg aria-hidden="true" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l8 3v6c0 5-5 9-8 11-3-2-8-6-8-11V5z M8 12l3 3 5-6"/></svg><h3>监管信息</h3><p>开户前可查阅经纪商的牌照、登记信息及对应机构。</p><a href="licenses.html">查看许可证与认证 ↗</a></article>
+<article><svg aria-hidden="true" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17l5-6 4 3 8-9 M15 5h5v5"/></svg><h3>AI 策略</h3><p>查看策略中的行情解读与关注价位，再结合自己的风险承受能力作判断。</p><a href="trading-signals.html">浏览交易策略 ↗</a></article>
+<article><svg aria-hidden="true" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M7 2h10q1 0 1 1v18q0 1-1 1H7q-1 0-1-1V3q0-1 1-1z M10 18h4"/></svg><h3>移动交易平台</h3><p>在 SmartHSB APP 中关注现货黄金与现货白银，查看行情、订单和持仓。</p><a href="download-app.html">了解 SmartHSB APP ↗</a></article>
+<article><svg aria-hidden="true" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8h18v4H3z M5 12v9h14v-9 M12 8v13 M12 8C3 8 5 1 9 4z M12 8c9 0 7-7 3-4z"/></svg><h3>新客活动</h3><p>查看入金赠金的参与资格、申请条件与使用规则，再决定是否参加。</p><a href="promotions.html">阅读活动规则 ↗</a></article>
+</div></div></section>
+<section class="metal-wrap metal-steps"><h2>如何开始贵金属交易？</h2><ol>
+<li><h3>下载并注册</h3><p>下载 SmartHSB APP，按提示填写注册资料。</p></li>
+<li><h3>验证账户</h3><p>申请真实账户，提交身份资料并查看审核结果。</p></li>
+<li><h3>账户入金</h3><p>通过账户支持的渠道入金，核对到账金额。</p></li>
+<li><h3>选择品种并下单</h3><p>搜索 XAU/USD 或 XAG/USD，核对方向、手数和价格后提交订单。</p></li>
+</ol><a class="metal-jump" href="account-real.html">了解真实账户开户流程 ↗</a></section>
+<section class="metal-wrap metal-guide"><h2>常见问题</h2>
 <details open><summary>如何读懂 XAU/USD 和 XAG/USD？</summary><p>XAU 代表黄金，XAG 代表白银。报价表示一金衡盎司对应金属的美元价格。</p></details>
 <details><summary>差价合约涉及实物交割吗？</summary><p>差价合约按开仓和平仓之间的价格变化计算盈亏，无需持有或交割金条、银条。杠杆会同时放大盈利与亏损。</p></details>
-<a href="demo.html">了解模拟账户 ↗</a></section></main>
+<details><summary>可以先练习黄金和白银交易吗？</summary><p>可以。模拟账户使用虚拟资金，可练习查看报价、设置手数、开仓和平仓。</p></details>
+</section>
+<section class="metal-wrap metal-account"><div><h2>先用模拟账户体验贵金属交易</h2><p>使用 $10,000 虚拟资金练习交易现货黄金与现货白银，无需入金。</p></div><a href="demo.html">开通账户体验　↗</a></section></main>
 <footer class="site-footer"><div class="container"><div class="footer-top"><a class="brand" href="index.html"><img alt="" height="34" src="assets/img/logo-s-app.png" width="34"/><span>Smart<span class="brand-name__accent">HSB</span><span class="brand-tag">Teman Trading Kamu</span></span></a><p>连接全球市场，陪伴每一步交易。</p><a class="text-link" href="contact.html">联系我们 ↗</a></div><div class="footer-links"><div><h3>交易</h3><a href="products.html">交易品种</a><a href="account-types.html">账户类型</a><a href="demo.html">模拟账户</a><a href="account-real.html">真实账户</a><a href="deposit-withdraw.html">入金出金</a><a href="promotions.html">新客赠金</a></div><div><h3>平台与工具</h3><a href="live-quotes.html">实时报价</a><a href="economic-calendar.html">财经日历</a><a href="platform-tutorial.html">平台教程</a></div><div><h3>学习与支持</h3><a href="learn.html">知识中心</a><a href="news.html">资讯中心</a><a href="help.html">帮助中心</a><a href="customer-complaint.html">客户投诉</a></div><div><h3>关于 SmartHSB</h3><a href="about.html">关于我们</a><a href="licenses.html">许可证与认证</a><a href="fraud-warning.html">防欺诈警示</a></div><div class="foot-dl"><h3>下载 APP</h3><div class="dl-box"><div class="dl-btns"><a class="store-btn" href="download-app.html"><img alt="从 App Store 下载 SmartHSB APP" decoding="async" height="40" loading="lazy" src="assets/img/platform/app_store.png" width="132"/></a><a class="store-btn" href="download-app.html"><img alt="从 Google Play 下载 SmartHSB APP" decoding="async" height="40" loading="lazy" src="assets/img/platform/google_play.png" width="132"/></a></div><div aria-label="APP 下载二维码" class="dl-qr" role="img"><svg aria-hidden="true" fill="none" height="26" stroke="currentColor" stroke-linejoin="round" stroke-width="1.5" viewbox="0 0 24 24" width="26"><path d="M4 4h6v6H4zM14 4h6v6h-6zM4 14h6v6H4z"></path><path d="M14 14h2.2v2.2H14zM17.8 14H20v2.2h-2.2zM14 17.8h2.2V20H14zM17.8 17.8H20V20h-2.2z"></path></svg><span>扫码下载</span></div></div></div></div> <span aria-hidden="true" class="footer-wordmark">SmartHSB</span><div class="legal">
 <div class="legal-title">合法性</div>
 <p class="legal-entity">SmartHSB 由 <b>PT Handal Semesta Berjangka</b> 运营 · 客服邮箱 <a href="mailto:info@smarthsb.co.id">info@smarthsb.co.id</a> · WhatsApp <a href="https://wa.me/628211019087" rel="noopener" target="_blank">+62 821-1019-087</a> · 电话 <a href="tel:+622150122288">+62 21-501-22288</a> · 客服时间 24/5</p>
