@@ -28,7 +28,35 @@
   const groups = [...document.querySelectorAll('.navigation-complete .nav-group')];
   groups.forEach(group => {
     const trigger = group.querySelector('.nav-trigger');
-    const links = [...group.querySelectorAll('.dropdown a')];
+    const links = [...group.querySelectorAll('.dropdown a, .dropdown summary')];
+    const markets = group.querySelector('.market-submenu');
+    if (markets) {
+      const summary = markets.querySelector('summary');
+      markets.addEventListener('pointerenter', e => {
+        if (e.pointerType === 'mouse') markets.open = true;
+      });
+      markets.addEventListener('pointerleave', e => {
+        if (e.pointerType === 'mouse') markets.open = false;
+      });
+      summary.addEventListener('click', e => {
+        if (e.pointerType === 'mouse') {
+          e.preventDefault();
+          markets.open = true;
+        }
+      });
+      summary.addEventListener('keydown', e => {
+        if (e.key === 'ArrowRight' || e.key === 'ArrowLeft') {
+          e.preventDefault();
+          markets.open = e.key === 'ArrowRight';
+        }
+        if (e.key === 'Escape' && markets.open) {
+          e.stopPropagation();
+          markets.open = false;
+        }
+      });
+      markets.addEventListener('focusout', () => { markets.open = false; });
+      group.addEventListener('mouseleave', () => { markets.open = false; });
+    }
     trigger.addEventListener('keydown', e => {
       if (e.key !== 'ArrowDown' && e.key !== 'ArrowUp') return;
       e.preventDefault();
