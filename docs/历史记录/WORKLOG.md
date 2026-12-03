@@ -161,3 +161,10 @@
 - 版本：market-overview.css → 639e04367f，四品种页 + xauusd.html 共 5 处引用同步。
 - 验证：Chrome 计算样式确认四页渐变边框生效、clip 为 padding-box/border-box；桌面四页 + 390px 手机截图目视正常；iframe 量测手机端 scrollW=docW=375、卡片无横向溢出；回归测试 28/28；git diff --check 通过。
 - 状态：已推送。7 个本地提交（6c1d52d..a16a30d）一次性 push（c40f120..a16a30d）；Actions run 47065078410 success；线上五页 HTTP 200、market-overview.css 线上 MD5=本地=639e04367f、渐变规则与四页引用版本均已生效。
+
+## 2026-12-03 · xauusd HERO 删除 24 小时涨跌与 24h 文字
+
+- 目标：用户要求删除 HERO 区「24 小时涨跌」与报价卡「24h」文字（后续接入实时数据）。
+- 实现：xauusd.html 两处——`.change` 段删除「　24 小时涨跌」，保留 ▲ 涨跌值；报价卡 extrema 行「24h 最低」→「最低」。纯文案改动，CSS/JS 无变化。
+- 验证：grep 零残留；保留项完整（▲ 32.50（1.24%）、最低 2,618.50）；回归测试 28/28；git diff --check 通过；Chrome 截图确认排版正常。
+- 状态：仅本地存档未推送。
