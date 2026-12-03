@@ -18,7 +18,7 @@
 .calc-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,3.4vw,52px);align-items:start}
 .calc-controls{display:grid;gap:22px}
 .gold-detail .calc-controls label,.gold-detail .calc-field-label{display:block;font-size:13px;color:#48606a;font-weight:600;margin-bottom:8px}
-.calc-field-head{display:flex;align-items:center;gap:14px;margin-bottom:8px}
+.calc-field-head{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:8px}
 .calc-field-head label{margin:0!important}
 .calc-lots-input{width:74px!important;padding:7px 10px!important;text-align:center;font:600 15px monospace!important;color:#115954!important;background:#eef8f5!important;border-color:#a9d0c7!important}
 .calc-slider{width:100%;accent-color:#0e7a69;height:26px;cursor:pointer;margin:2px 0}

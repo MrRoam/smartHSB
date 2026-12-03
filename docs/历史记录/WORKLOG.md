@@ -144,3 +144,11 @@
 - 版本：gold-instrument.css → a3f2cd1b92，xauusd.html 引用同步。
 - 验证：量测左基准统一（134/200/134/134/134）；CSS 引用与文件 hash 一致；回归测试 28/28；git diff --check 通过；截图确认协调无新问题。
 - 状态：仅本地存档未推送。
+
+## 2026-12-03 · 回退手数输入框对齐改动
+
+- 目标：用户确认原布局（输入框靠右）更合适，要求回退上一节「设计审视与对齐优化」中的手数输入框左对齐改动。
+- 实现：.calc-field-head 恢复 justify-content:space-between、gap 12，输入框回到卡片右侧原位；其余改动（标题统一、示例标注清除等）保持不变。
+- 版本：gold-instrument.css 恢复 b16c9aed43，xauusd.html 引用同步。
+- 验证：CSS 引用与文件 hash 一致；回归测试 28/28；git diff --check 通过。
+- 状态：仅本地存档未推送。
