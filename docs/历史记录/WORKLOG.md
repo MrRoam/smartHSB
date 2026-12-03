@@ -125,7 +125,7 @@
 - 实现：标题移出 calc-card 至 section 顶部，改为标准 h2 + p；合并原 calc-baseline 与 calc-lead 两段说明为一段 p。删除 calc-head/calc-title/calc-index/calc-baseline/calc-lead 专用样式，calc-card 增加 margin-top:22px 保持间距。
 - 版本：gold-instrument.css → b16c9aed43，xauusd.html 引用同步。
 - 验证：回归测试 28/28；git diff --check 通过；Chrome headless 截图确认标题字号、位置与其他章节 h2 一致，无 04 编号。
-- 状态：仅本地存档未推送。
+- 状态：仅本地存档未推送（4a2e9a6）。
 
 ## 2026-12-03 · 黄金详情页清除示例/非实时标注
 
@@ -133,4 +133,14 @@
 - 实现：xauusd.html 价格说明改为「卖出价 · 美元 / 金衡盎司」；删除报价卡「示例快照 · 非实时」「示例占比」两处 small；图表 figcaption 去「· 示例行情」、svg aria-label 去「示例」；gold-chart.js 的 aria-label 同步去「示例」。页脚「本页界面、价格及图表为展示示例，不提供实时行情，也不构成投资建议」改为「本页信息不构成投资建议」，保留合规声明。计价单位、价格性质及 meta 描述中的「示例报价」SEO 文案保留。
 - 版本：gold-chart.js → 838c4f7bcb，xauusd.html 引用同步；gold-instrument.css 保持 b16c9aed43。
 - 验证：目标标注 grep 0 残留、保留项齐全；回归测试 28/28；git diff --check 通过；Chrome headless 截图确认 HERO 排版正常。
+- 状态：仅本地存档未推送（f90e6fb）。
+
+## 2026-12-03 · 黄金详情页设计审视与对齐优化
+
+- 目标：以专业设计角度审视 xauusd.html 布局与设计，调整可优化处。
+- 审视方法：Chrome headless 全页长图 + 分段放大 + 桌面/390px 手机截图；iframe 注入量测元素坐标与横向溢出。确认 FAQ 大字为动效初始态（非 bug）；375px 视口 scrollWidth=clientWidth 无横向溢出；header 4px 轻微挤压为既有状态。
+- 发现并修复：计算器「交易手数」输入框原受 .calc-field-head 的 justify-content:space-between 推到卡片最右（x=537），与滑块/价格框/杠杆按钮的左基准（x=134）不一致。移除 space-between、gap 12→14，输入框回到标签右侧（x=200），全域左对齐统一。
+- 保留未改：页面既有设计语言、报价卡删标注后的留白、各章节分隔线与对齐均规范；避免过度改动。
+- 版本：gold-instrument.css → a3f2cd1b92，xauusd.html 引用同步。
+- 验证：量测左基准统一（134/200/134/134/134）；CSS 引用与文件 hash 一致；回归测试 28/28；git diff --check 通过；截图确认协调无新问题。
 - 状态：仅本地存档未推送。
