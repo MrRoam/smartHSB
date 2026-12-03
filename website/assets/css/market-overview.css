@@ -38,3 +38,6 @@
 .fx-grid article{padding:18px 20px;border:1px solid #d9e4e5;border-radius:14px}
 .fx-grid h4{font-size:17px;margin:0 0 5px}.fx-grid strong{font:500 15px monospace;color:#44676a}
 .fx-heading{margin:24px 0 12px;font-size:20px}
+
+/* Align market FAQs with the surrounding page content. */
+.internal-site[data-page] .market-faq > .wrap { width: min(1080px, calc(100% - 40px)); max-width: 1080px; }
