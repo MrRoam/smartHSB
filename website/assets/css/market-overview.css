@@ -41,3 +41,15 @@
 
 /* Align market FAQs with the surrounding page content. */
 .internal-site[data-page] .market-faq > .wrap { width: min(1080px, calc(100% - 40px)); max-width: 1080px; }
+
+/* 品种选择卡 · 彩虹渐变描边（2026-12-03）：与账户卡 .cmp.real（subpages.css）同款
+   双层背景——padding-box 白底 + border-box 160deg 渐变，2px 透明边框透出渐变。
+   用 data-page 精确限定四个品种页，xauusd.html 引用本文件但无这些卡片，不受影响。 */
+.internal-site[data-page="precious-metals"] .metal-grid article,
+.internal-site[data-page="indices"] .metal-grid article,
+.internal-site[data-page="energy"] .metal-grid article,
+.internal-site[data-page="forex"] .fx-grid article {
+  border: 2px solid transparent;
+  background: linear-gradient(#fff,#fff) padding-box,
+              linear-gradient(160deg,#FFDE59 12%,#FF9A4D 32%,#9A5CF0 54%,#2E9BF0 76%,#4BEFAE 94%) border-box;
+}

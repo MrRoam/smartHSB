@@ -152,3 +152,12 @@
 - 版本：gold-instrument.css 恢复 b16c9aed43，xauusd.html 引用同步。
 - 验证：CSS 引用与文件 hash 一致；回归测试 28/28；git diff --check 通过。
 - 状态：仅本地存档未推送。
+
+## 2026-12-03 · 四品种页选择卡应用彩虹渐变边框
+
+- 目标：用户要求贵金属/指数/能源/外汇选择框统一用图1（账户卡 .cmp.real）的彩虹渐变描边。
+- 图1实现源：subpages.css:90 双层背景——`linear-gradient(#fff,#fff) padding-box, linear-gradient(160deg,#FFDE59 12%,#FF9A4D 32%,#9A5CF0 54%,#2E9BF0 76%,#4BEFAE 94%) border-box` + 2px 透明边框。经 Chrome 计算样式提取确认精确值。
+- 实现：market-overview.css 末尾追加规则，用 `data-page="precious-metals|indices|energy|forex"` 精确限定，命中 `.metal-grid article`（贵金属/指数/能源）与 `.fx-grid article`（外汇），套用同款双层渐变；圆角保留各自原值（18px/14px）。xauusd.html 共用本 CSS 但无这些卡片（found:false），不受影响。
+- 版本：market-overview.css → 639e04367f，四品种页 + xauusd.html 共 5 处引用同步。
+- 验证：Chrome 计算样式确认四页渐变边框生效、clip 为 padding-box/border-box；桌面四页 + 390px 手机截图目视正常；iframe 量测手机端 scrollW=docW=375、卡片无横向溢出；回归测试 28/28；git diff --check 通过。
+- 状态：仅本地存档未推送。
