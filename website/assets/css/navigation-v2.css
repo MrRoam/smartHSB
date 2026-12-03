@@ -397,3 +397,8 @@
     box-shadow:0 16px 34px #07132120;
   }
 }
+
+/* Linked categories use the same full-width hit area as the other menus. */
+.site-header .market-options li:has(> a) { display: block; padding: 0; }
+.site-header .market-options li:has(> a)::before { display: none; }
+.site-header .market-options li > a { --nav-menu-icon: inherit; }
