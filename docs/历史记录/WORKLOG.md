@@ -160,4 +160,4 @@
 - 实现：market-overview.css 末尾追加规则，用 `data-page="precious-metals|indices|energy|forex"` 精确限定，命中 `.metal-grid article`（贵金属/指数/能源）与 `.fx-grid article`（外汇），套用同款双层渐变；圆角保留各自原值（18px/14px）。xauusd.html 共用本 CSS 但无这些卡片（found:false），不受影响。
 - 版本：market-overview.css → 639e04367f，四品种页 + xauusd.html 共 5 处引用同步。
 - 验证：Chrome 计算样式确认四页渐变边框生效、clip 为 padding-box/border-box；桌面四页 + 390px 手机截图目视正常；iframe 量测手机端 scrollW=docW=375、卡片无横向溢出；回归测试 28/28；git diff --check 通过。
-- 状态：仅本地存档未推送。
+- 状态：已推送。7 个本地提交（6c1d52d..a16a30d）一次性 push（c40f120..a16a30d）；Actions run 47065078410 success；线上五页 HTTP 200、market-overview.css 线上 MD5=本地=639e04367f、渐变规则与四页引用版本均已生效。
