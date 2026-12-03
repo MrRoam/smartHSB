@@ -10,4 +10,7 @@ node_modules/
 skills-lock.json
 
 # AI 过程文件（WorkBuddy / Codex 等工具的过程产物，本地留存不上传）
-_process/
+/docs/历史记录/本地交接资料/
+
+# Codex 本地过程文件
+/.codex/work/
