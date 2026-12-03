@@ -118,3 +118,11 @@
 - 版本：gold-instrument.css → a5a778b30f、gold-calculator.js → fe01fbbab8，xauusd.html 引用同步。
 - 验证：JS 语法通过；HTML 标签配对通过；回归测试 28/28；Chrome headless 1440 宽截图与设计稿一致（$132.72 / $26,544.00 / 10 盎司 / $0.10）；DOM 交互实测通过（1:50→$530.88、1:400→$66.36、手数 1.5→$398,160.00、价格 2000→$300,000.00、滑块 0.5→手数框同步 0.5）。
 - 状态：仅本地存档未推送（6c1d52d）。
+
+## 2026-12-03 · 计算器标题对齐章节统一格式
+
+- 目标：xauusd.html「保证金与点值计算器」标题原为卡片内的编号 04 方块 + 小字号特殊样式，用户要求与「黄金合约规格」「XAU/USD 价格趋势」等章节标题同格式。
+- 实现：标题移出 calc-card 至 section 顶部，改为标准 h2 + p；合并原 calc-baseline 与 calc-lead 两段说明为一段 p。删除 calc-head/calc-title/calc-index/calc-baseline/calc-lead 专用样式，calc-card 增加 margin-top:22px 保持间距。
+- 版本：gold-instrument.css → b16c9aed43，xauusd.html 引用同步。
+- 验证：回归测试 28/28；git diff --check 通过；Chrome headless 截图确认标题字号、位置与其他章节 h2 一致，无 04 编号。
+- 状态：仅本地存档未推送。

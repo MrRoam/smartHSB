@@ -13,14 +13,8 @@
 .gold-block{padding-block:clamp(32px,5vw,62px);border-bottom:1px solid #dce8e6}
 .gold-detail .note-label{font-size:13px;color:#536770}
 .gold-specs{gap:0 24px}.gold-specs div{border-bottom:1px solid #dce8e6;padding:14px 0}
-/* 保证金与点值计算器（2026-12-03 按设计稿重做：编号卡片 + 手数滑块/手动输入 + 4 档杠杆 + 大数字结果卡） */
-.calc-card{border:1px solid #d9e6e2;border-radius:20px;background:#fbfdfc;padding:clamp(20px,3.2vw,42px)}
-.gold-detail .calc-head{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap}
-.gold-detail .calc-title{display:flex;align-items:center;gap:14px}
-.gold-detail .calc-title h2{margin:0;font-size:clamp(19px,2.2vw,25px);color:#173039}
-.calc-index{display:inline-flex;align-items:center;justify-content:center;width:42px;height:34px;border-radius:9px;background:#eef4f3;color:#48606a;font:600 14px monospace}
-.gold-detail .calc-baseline{margin:0;font-size:12px;color:#78909a}
-.gold-detail .calc-lead{margin:10px 0 22px;font-size:14px}
+/* 保证金与点值计算器（标题与其他章节统一为 section 顶部 h2 + p；卡片内为手数滑块/手动输入 + 4 档杠杆 + 大数字结果卡） */
+.calc-card{border:1px solid #d9e6e2;border-radius:20px;background:#fbfdfc;padding:clamp(20px,3.2vw,42px);margin-top:22px}
 .calc-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,3.4vw,52px);align-items:start}
 .calc-controls{display:grid;gap:22px}
 .gold-detail .calc-controls label,.gold-detail .calc-field-label{display:block;font-size:13px;color:#48606a;font-weight:600;margin-bottom:8px}
