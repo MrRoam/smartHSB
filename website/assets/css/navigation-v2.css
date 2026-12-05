@@ -41,6 +41,7 @@
   font-size: 12px;
   float: none;
 }
+.navigation-complete .nav-group--test .dropdown,
 .navigation-complete .nav-group--support .dropdown,
 .navigation-complete .nav-group--company .dropdown {
   left: auto;
