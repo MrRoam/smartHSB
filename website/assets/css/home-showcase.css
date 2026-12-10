@@ -17,7 +17,7 @@
 .showcase-tag { display:inline-flex; align-items:center; gap:8px; margin:0 0 22px; color:#146653; font-size:14px; font-weight:600; }
 .showcase-tag svg { width:21px; height:21px; flex:none; color:#147a63; }
 .showcase h1 { margin:0; font-size:clamp(38px,4.25vw,65px); font-weight:660; line-height:1.19; letter-spacing:-.045em; color:#102c32; }
-.showcase h1 span { color:#086c5c; }
+.showcase h1 span { color:#086c5c; background:linear-gradient(90deg,#1e5cd2,#087f9a,#006c45); -webkit-background-clip:text; background-clip:text; -webkit-text-fill-color:transparent; }
 .showcase-summary { margin:20px 0 28px; font-size:clamp(16px,1.5vw,22px); color:#354f57; }
 .showcase-actions { display:flex; flex-wrap:wrap; gap:10px; }
 .showcase-actions a,.showcase-controls button { display:inline-flex; align-items:center; justify-content:center; gap:15px; padding:12px 21px; min-height:46px; border-radius:24px; border:1px solid #9eb5b1; color:#143b38; background:white; font-weight:600; text-decoration:none; }
