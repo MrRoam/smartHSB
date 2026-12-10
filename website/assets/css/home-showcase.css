@@ -15,7 +15,7 @@
 .showcase-grid { min-height:530px; display:grid; grid-template-columns:1.08fr 1fr; gap:2%; align-items:center; padding-block:32px; }
 .showcase-copy { position:relative; z-index:1; }
 .showcase-tag { display:inline-flex; align-items:center; gap:8px; margin:0 0 22px; color:#146653; font-size:14px; font-weight:600; }
-.showcase-tag span { border:1px solid #739f90; border-radius:45% 45% 60% 60%; padding:0 4px; }
+.showcase-tag svg { width:21px; height:21px; flex:none; color:#147a63; }
 .showcase h1 { margin:0; font-size:clamp(38px,4.25vw,65px); font-weight:660; line-height:1.19; letter-spacing:-.045em; color:#102c32; }
 .showcase h1 span { color:#086c5c; }
 .showcase-summary { margin:20px 0 28px; font-size:clamp(16px,1.5vw,22px); color:#354f57; }
