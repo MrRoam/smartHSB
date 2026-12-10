@@ -4,7 +4,7 @@
 
 ## 首页 HERO 轮播维护
 
-首张展示附件的手机行情界面。图片位于 `website/assets/img/home-hero/`。新增海报时在正式首页的 `.showcase-track` 内追加 `<article data-hero-slide hidden aria-label="海报主题"><img class="showcase-poster" src="assets/img/home-hero/文件名.webp" width="原图宽" height="原图高" alt="海报内容"></article>`，同步根目录镜像及其 website/ 路径前缀。第二张起自动显示上／下一张与页码，支持键盘方向键，按用户操作切换。
+首张展示附件的手机行情界面，操作区仅保留“免费体验模拟账户”。图片位于 `website/assets/img/home-hero/`。新增海报时在正式首页的 `.showcase-track` 内追加 `<article data-hero-slide hidden aria-label="海报主题"><img class="showcase-poster" src="assets/img/home-hero/文件名.webp" width="原图宽" height="原图高" alt="海报内容"></article>`，同步根目录镜像及其 website/ 路径前缀。第二张起自动显示上／下一张与页码，支持键盘方向键，按用户操作切换。
 
 ## 落地页测试导航
 
