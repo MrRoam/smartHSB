@@ -49,8 +49,8 @@
 ## 设计边界与内容
 
 - 首页参考：<https://minpilot.webflow.io/>。以蓝、青、薄荷绿、浅色背景、留白及明确的产品展示为方向，保留 SmartHSB 品牌。
-- 用户确认的 HERO 是 `#intro-portal` 光门首屏，包含门、人物、文案、动画及底部六个机构徽章。可根据主色调调色；未经用户明确要求，不改构图、内容、动画逻辑，也不替换视频。
-- HERO 资源：`website/assets/css/intro-portal.css`、`website/assets/js/intro-portal.js`、`website/assets/video/intelligencelayer.mp4`。
+- 首页 HERO 采用浅色行情轮播，保留 `#intro-portal` 作为导航吸顶判断入口。首张使用 APP 行情界面，下方展示六个机构标识和风险提示。
+- HERO 样式与切换逻辑位于 `website/assets/css/home-showcase.css`、`website/assets/js/home-showcase.js`；新增海报方式见 STATUS.md。
 - 当前首页专属样式：`website/assets/css/home-minpilot.css`。新首页不重新接入旧 `home-bluegreen.css`；先查样式归属，避免重复主题覆盖。
 - 首页和内页共用资源时，要限定修改作用域，避免首页改版破坏内页。
 - 重设计应保留原有产品与说明：四类市场的 25 个品种（2 贵金属、5 股指、17 外汇、1 能源）、模拟账户、平台功能、监管及资金隔离、支付与保险条件、积分与活动、六年奖项、五家媒体、FAQ、运营信息、牌照和风险披露。
