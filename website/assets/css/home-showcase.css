@@ -1,5 +1,5 @@
 /* Light navigation over the homepage product illustration. */
-.home-minpilot .site-header:not(.sticky) { color:#162d36; background:#fffffff5!important; }
+.home-minpilot .site-header:not(.sticky) { color:#162d36; background:transparent!important; }
 .home-minpilot .site-header:not(.sticky) :is(.brand,.nav-trigger,.nav-home,.language-menu,.language-placeholder,.menu-toggle) { color:#213940; }
 .home-minpilot .site-header:not(.sticky) .brand-name__accent { color:#06745e; }
 .home-minpilot .site-header:not(.sticky) :focus-visible { outline-color:#125589!important; }
@@ -7,10 +7,10 @@
 .home-minpilot .site-header:not(.sticky) .brand-mark__on-dark { opacity:0; }
 .home-minpilot .site-header:not(.sticky) .brand-award { filter:none; }
 .home-minpilot .site-header:not(.sticky) .menu-toggle span { background:#213940; }
-.showcase { color:#102c32; background:#f7fbfa; padding-top:96px; }
+.showcase { color:#102c32; background:url('../img/home-hero/candles.svg') center/cover no-repeat, radial-gradient(ellipse at 75% 48%,#d5f2e9 0%,transparent 49%), linear-gradient(115deg,#fff 18%,#f0f7fa 100%); padding-top:96px; }
 .showcase [hidden] { display:none!important; }
-.showcase-track { background:radial-gradient(ellipse at 75% 48%,#d5f2e9 0%,transparent 49%),linear-gradient(115deg,#fff 18%,#f0f7fa 100%); }
-.showcase-slide { background: url('../img/home-hero/candles.svg') center/cover; }
+
+
 .showcase-grid,.showcase-trust { width:min(1180px,90%); margin:auto; }
 .showcase-grid { min-height:530px; display:grid; grid-template-columns:1.08fr 1fr; gap:2%; align-items:center; padding-block:32px; }
 .showcase-copy { position:relative; z-index:1; }
