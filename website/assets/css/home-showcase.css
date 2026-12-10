@@ -37,7 +37,7 @@
 .showcase-quote i { display:inline-block; width:9px; height:7px; background:#bd902f; transform:skew(-14deg); }
 .showcase-quote strong { font-size:27px; display:block; letter-spacing:-.03em; }
 .showcase-quote span { color:#ae383d; font-size:12px; }
-.showcase-order { right:0; bottom:19%; }
+.showcase-order { left:2%; bottom:19%; }
 .showcase-order div { display:flex; margin-top:7px; }
 .showcase-order span { background:#a43c4a; color:white; padding:5px 9px; font-size:10px; border-radius:6px 0 0 6px; }
 .showcase-order span+span { background:#086d59; border-radius:0 6px 6px 0; }
@@ -69,14 +69,14 @@
 }
 
 .showcase-regulator {
-  top:calc(6% + 24px); right:0; display:flex; align-items:center; gap:9px;
+  bottom:19%; right:0; display:flex; align-items:center; gap:9px;
   padding:10px 15px; border-radius:18px;
 }
 .showcase-regulator img { width:30px; height:auto; }
 .showcase-regulator small { display:block; color:#54646d; font-size:11px; }
 .showcase-regulator b { display:block; font-size:16px; letter-spacing:.025em; }
 @media(max-width:900px) {
-  .showcase-regulator { top:calc(3% + 16px); gap:6px; padding:7px 10px; }
+  .showcase-regulator { gap:6px; padding:7px 10px; }
   .showcase-regulator img { width:23px; }
   .showcase-regulator b { font-size:13px; }
   .showcase-quote { top:24%; }
@@ -99,4 +99,7 @@
     translate:var(--shift-x,0px) var(--shift-y,0px);
     transition:translate .24s ease-out;
   }
+}
+@media (max-width:400px) {
+  .showcase-regulator { bottom:45%; }
 }
