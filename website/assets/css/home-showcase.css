@@ -69,14 +69,14 @@
 }
 
 .showcase-regulator {
-  top:6%; right:0; display:flex; align-items:center; gap:9px;
+  top:calc(6% + 24px); right:0; display:flex; align-items:center; gap:9px;
   padding:10px 15px; border-radius:18px;
 }
 .showcase-regulator img { width:30px; height:auto; }
 .showcase-regulator small { display:block; color:#54646d; font-size:11px; }
 .showcase-regulator b { display:block; font-size:16px; letter-spacing:.025em; }
 @media(max-width:900px) {
-  .showcase-regulator { top:3%; gap:6px; padding:7px 10px; }
+  .showcase-regulator { top:calc(3% + 16px); gap:6px; padding:7px 10px; }
   .showcase-regulator img { width:23px; }
   .showcase-regulator b { font-size:13px; }
   .showcase-quote { top:24%; }
