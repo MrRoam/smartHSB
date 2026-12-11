@@ -24,7 +24,7 @@
   let current = 0;
   function show(index) {
     current = (index + slides.length) % slides.length;
-    slides.forEach((slide, position) => { slide.hidden = position !== current; });
+    slides.forEach((slide, position) => { slide.inert = position !== current; });
     status.textContent = (current + 1) + ' / ' + slides.length;
   }
 
@@ -35,6 +35,7 @@
     event.preventDefault();
     show(current + (event.key === 'ArrowLeft' ? -1 : 1));
   });
+  slides.forEach(slide => { slide.hidden = false; });
   show(0);
   controls.hidden = false;
 })();
