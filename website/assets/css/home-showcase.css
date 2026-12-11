@@ -158,3 +158,6 @@
 .custody-partners { display:flex; flex-wrap:wrap; gap:6px 18px; margin:10px 0; }
 .custody-partners span { display:inline-flex; align-items:center; gap:6px; font-size:13px; color:#395557; }
 .custody-partners img { display:block; width:70px; height:28px; object-fit:contain; background:transparent; padding:3px; box-sizing:border-box; }
+
+.custody-limit { display:flex; align-items:baseline; flex-wrap:wrap; gap:0 .45em; margin:4px 0 8px; color:#085e50; font-size:15px; font-weight:650; }
+.custody-limit strong { font-size:clamp(27px,3.3vw,48px); letter-spacing:-.045em; line-height:1.12; font-weight:750; }
