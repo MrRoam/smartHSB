@@ -20,22 +20,63 @@
   if (slides.length < 2) return;
 
   const controls = hero.querySelector('.showcase-controls');
-  const status = controls.querySelector('output');
+  const playback = controls.querySelector('.showcase-play');
+  const reduced = matchMedia('(prefers-reduced-motion:reduce)');
   let current = 0;
-  function show(index) {
-    current = (index + slides.length) % slides.length;
-    slides.forEach((slide, position) => { slide.inert = position !== current; });
-    status.textContent = (current + 1) + ' / ' + slides.length;
+  let timer;
+  let paused = false;
+  let hovering = false;
+
+  const markers = slides.map((slide, index) => {
+    const marker = document.createElement('button');
+    marker.type = 'button';
+    marker.className = 'showcase-marker';
+    marker.setAttribute('aria-label', '切换到' + slide.getAttribute('aria-label'));
+    marker.addEventListener('click', () => show(index));
+    controls.insertBefore(marker, playback);
+    slide.hidden = false;
+    return marker;
+  });
+
+  function schedule() {
+    clearTimeout(timer);
+    const motionOff = reduced.matches || document.body.classList.contains('motion-off');
+    playback.hidden = motionOff;
+    if (motionOff || paused || hovering || document.hidden || hero.contains(document.activeElement)) return;
+    timer = setTimeout(() => show(current + 1), 7000);
   }
 
-  controls.querySelector('[data-prev]').onclick = () => show(current - 1);
-  controls.querySelector('[data-next]').onclick = () => show(current + 1);
+  function show(index) {
+    current = (index + slides.length) % slides.length;
+    slides.forEach((slide, position) => {
+      slide.inert = position !== current;
+      markers[position].setAttribute('aria-current', String(position === current));
+    });
+    schedule();
+  }
+
+  playback.addEventListener('click', () => {
+    paused = !paused;
+    playback.classList.toggle('is-paused', paused);
+    playback.setAttribute('aria-label', paused ? '恢复自动轮播' : '暂停自动轮播');
+    schedule();
+  });
   controls.addEventListener('keydown', event => {
-    if (!['ArrowLeft', 'ArrowRight'].includes(event.key)) return;
+    if (!event.target.matches('.showcase-marker') || !['ArrowLeft', 'ArrowRight'].includes(event.key)) return;
     event.preventDefault();
     show(current + (event.key === 'ArrowLeft' ? -1 : 1));
+    markers[current].focus();
   });
-  slides.forEach(slide => { slide.hidden = false; });
+  hero.addEventListener('pointerenter', event => {
+    hovering = event.pointerType === 'mouse';
+    schedule();
+  });
+  hero.addEventListener('pointerleave', () => { hovering = false; schedule(); });
+  hero.addEventListener('focusin', schedule);
+  hero.addEventListener('focusout', () => queueMicrotask(schedule));
+  document.addEventListener('visibilitychange', schedule);
+  reduced.addEventListener('change', schedule);
+  new MutationObserver(schedule).observe(document.body, { attributes:true, attributeFilter:['class'] });
   show(0);
   controls.hidden = false;
 })();
