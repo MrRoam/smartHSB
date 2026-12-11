@@ -157,4 +157,4 @@
 
 .custody-partners { display:flex; flex-wrap:wrap; gap:6px 18px; margin:10px 0; }
 .custody-partners span { display:inline-flex; align-items:center; gap:6px; font-size:13px; color:#395557; }
-.custody-partners img { display:block; width:70px; height:28px; object-fit:contain; background:white; border-radius:4px; padding:3px; box-sizing:border-box; }
+.custody-partners img { display:block; width:70px; height:28px; object-fit:contain; background:transparent; padding:3px; box-sizing:border-box; }
