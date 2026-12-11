@@ -10,7 +10,7 @@
 
 ## 首页 HERO 轮播维护
 
-导航与 HERO 共用连续的 K 线渐变背景。首张展示附件的手机行情界面，操作区保留蓝绿渐变的“免费体验模拟账户”按钮。手机、黄金报价、外汇报价与 BAPPEBTI 徽章分层浮动，桌面卡片随指针轻移。鼠标移到手机图像时手机平滑转正，移出后恢复倾斜；关闭动效或触屏保持静态倾斜。黄金与 AUD/JPY 报价位于手机左侧，监管徽章位于手机右下方。页脚关闭动效或系统启用减少动态效果后静止。图片位于 `website/assets/img/home-hero/`。新增海报时在正式首页的 `.showcase-track` 内追加 `<article data-hero-slide hidden aria-label="海报主题"><img class="showcase-poster" src="assets/img/home-hero/文件名.webp" width="原图宽" height="原图高" alt="海报内容"></article>`，同步根目录镜像及其 website/ 路径前缀。两张及以上时按海报数量生成可点击短线，每 7 秒循环一次；支持键盘方向键和暂停。鼠标悬停、焦点在轮播内、标签页隐藏或动效关闭时暂停。
+导航与 HERO 共用连续的 K 线渐变背景。首张展示附件的手机行情界面，操作区保留蓝绿渐变的“免费体验模拟账户”按钮。手机、黄金报价、外汇报价与 BAPPEBTI 徽章分层浮动，桌面卡片随指针轻移。鼠标移到手机图像时手机平滑转正，移出后恢复倾斜；关闭动效或触屏保持静态倾斜。黄金与 AUD/JPY 报价位于手机左侧，监管徽章位于手机右下方。页脚关闭动效或系统启用减少动态效果后静止。图片位于 `website/assets/img/home-hero/`。新增海报时在正式首页的 `.showcase-track` 内追加 `<article data-hero-slide hidden aria-label="海报主题"><img class="showcase-poster" src="assets/img/home-hero/文件名.webp" width="原图宽" height="原图高" alt="海报内容"></article>`，同步根目录镜像及其 website/ 路径前缀。两张及以上时按海报数量生成可点击短线，每 7 秒循环一次；从右向左滑动，末张回到首张方向一致；仅显示短线，支持键盘方向键。键盘焦点在轮播内、标签页隐藏或动效关闭时暂停。
 
 ## 落地页测试导航
 
