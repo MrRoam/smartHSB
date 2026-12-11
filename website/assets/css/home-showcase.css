@@ -112,13 +112,18 @@
   body:not(.motion-off) .showcase-device img:hover { transform:rotate(0deg); }
 }
 
-.showcase .welcome-title { margin:0; font-size:clamp(36px,4.2vw,64px); line-height:1.2; letter-spacing:-.04em; color:#102c32; }
-.welcome-title span { color:#08746a; }
-.welcome-ai { max-width:34em; margin:0 0 26px; border-left:3px solid #168472; padding-left:14px; }
-.welcome-ai b { color:#0b655a; }
-.welcome-ai p { margin:4px 0 0; line-height:1.6; color:#354f57; }
-.welcome-portrait { position:relative; width:min(100%,460px); margin:0 auto; padding:0 0 18px 18px; box-sizing:border-box; }
-.welcome-portrait img { display:block; width:100%; height:auto; border-radius:24px; }
-.welcome-portrait figcaption { position:absolute; left:0; bottom:0; display:grid; gap:2px; padding:14px 20px; background:#fff9eb; border:1px solid #dbc999; border-radius:14px; color:#564018; box-shadow:0 6px 24px #40331920; }
-.welcome-portrait strong { font-size:clamp(24px,2.4vw,36px); line-height:1.2; }
-.welcome-portrait small { font-size:12px; }
+.showcase-track { display:grid; }
+.showcase-track > [data-hero-slide] { grid-area:1 / 1; min-width:0; align-self:center; }
+.showcase-track > [inert] { visibility:hidden; }
+.showcase .welcome-title { margin:0; font-size:clamp(32px,3.5vw,54px); line-height:1.2; letter-spacing:-.035em; color:#102c32; }
+.welcome-title span { display:block; margin-top:.12em; color:#08694f; font-size:.78em; }
+.welcome-title strong { font-size:2.5em; line-height:1; letter-spacing:-.05em; }
+.welcome-terms { margin:20px 0; color:#324e54; font-size:clamp(16px,1.3vw,20px); line-height:1.6; }
+.welcome-details { border-top:1px solid #b9d0c8; margin-top:24px; padding-top:10px; max-width:32em; color:#425b5d; font-size:14px; line-height:1.6; }
+.welcome-details p { margin:4px 0; }
+.welcome-details b { margin-right:.65em; color:#1c4543; }
+.welcome-art { display:block; width:100%; height:auto; border-radius:24px; }
+@media (max-width:760px) {
+  .welcome-art { max-width:400px; margin:auto; }
+  .welcome-details { margin-top:16px; }
+}
