@@ -6,7 +6,7 @@
 
 新增「教育 → 洞察」，沿用附件的文章、品种和资讯占位结构。聚合页与文章详情在示例阶段使用 noindex，正式收录前需替换示例、核实作者和资料来源，并为正式文章配置独立静态地址与元数据。
 
-列表页 `website/insight.html` 使用附件内 16 张封面，支持分类、搜索和分页。详情 `website/insight-article.html?id=gold-bars` 为共用模板，示例数据见 `website/assets/js/insight-data.js`，调整文章时同步更新列表静态内容。反馈仅保存在本机。已复查 320、390、768、1024 和 1440px 下的导航、标题、筛选和详情布局，修复固定导航遮挡和小屏菜单越界。28 项现有测试通过。
+按负责人确认恢复桌面附件 index-insight.html 的正文框架，接入官网页头和页脚。聚合页 `website/insight.html` 保留行情条、分类、精选与最新双栏、分类文章及侧栏。导语和按钮使用官网蓝绿配色。附件内封面已拆为独立图片。分类用 #gold、#index、#forex、#oil。示例详情 `website/insight-article.html?id=gold-1`。文章数据见 `assets/js/insight-data.js` 和 `assets/js/insight-article.js`。作者、审核与行情均为展示示例，反馈仅保存在本机。已对照附件复查首屏模块尺寸，检查 320、390、681、768、1024、1440px 的分类、搜索、分页、详情与目录，修复窄屏分类裁切及搜索遮挡。28 项现有测试通过。
 
 ## 客户资金保障页条款与证书
 
