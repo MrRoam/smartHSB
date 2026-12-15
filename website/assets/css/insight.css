@@ -2592,7 +2592,7 @@
 
     /* ===== t136：头部卡片上半部分改为浅蓝渐变，去掉左侧蓝色竖条 ===== */
     .hub-header-card .hub-intro {
-      border-left-color: transparent;
+      border-left: 0;
       background: linear-gradient(135deg, #eef5ff 0%, #f1fff7 45%, #FFFFFF 100%);
     }
 
