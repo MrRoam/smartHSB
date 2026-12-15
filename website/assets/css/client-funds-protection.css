@@ -29,7 +29,44 @@
 .page-client-funds-protection .cfp-policy { margin-top: 22px; padding: 24px; background: #e4f0ee; border-radius: 10px; color: #415b60; font-size: 14px; line-height: 1.8; }
 .page-client-funds-protection .cfp-policy p { margin: 0; }
 .page-client-funds-protection .cfp-policy div { display: flex; flex-wrap: wrap; gap: 12px 24px; margin-top: 12px; }
-.page-client-funds-protection .cfp-policy a { color: #006d62; text-decoration: underline; text-underline-offset: 3px; }
+.cfp-policy button { padding: 0; border: 0; background: none; font: inherit; cursor: pointer; }
+.page-client-funds-protection .cfp-policy :is(a,button):not([hidden]),
+.page-client-funds-protection .cfp-source-link {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  color: #006d62;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.cfp-policy [hidden], .cfp-dialog:not([open]) { display: none; }
+html:has(.cfp-dialog[open]) { overflow: hidden; }
+.cfp-dialog {
+  margin: auto;
+  padding: 0;
+  width: min(840px, calc(100% - 24px));
+  height: 88vh;
+  height: min(88dvh, 900px);
+  max-height: calc(100% - 24px);
+  background: white;
+  color: var(--site-ink);
+  border: 1px solid var(--site-line);
+  border-radius: 16px;
+}
+.cfp-dialog[open] { display: flex; flex-direction: column; }
+.cfp-dialog::backdrop { background: rgba(12, 38, 45, .6); }
+.cfp-dialog-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 12px clamp(12px, 3vw, 24px);
+  border-bottom: 1px solid var(--site-line);
+}
+.cfp-dialog-head h2 { font-size: clamp(17px, 3vw, 24px); line-height: 1.4; }
+.cfp-dialog-head form { flex: none; }
+.cfp-dialog iframe { flex: 1; min-height: 0; width: 100%; border: 0; }
+.cfp-source-link { justify-content: center; border-top: 1px solid var(--site-line); font-size: 14px; }
 .page-client-funds-protection .cfp-steps { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 28px; padding-left: 24px; }
 .page-client-funds-protection .cfp-steps li { padding-left: 5px; color: #00736b; }
 .page-client-funds-protection .cfp-steps b { color: #163d47; font-size: 17px; }
@@ -121,7 +158,6 @@
   .page-client-funds-protection .cfp-policy { margin-top: 12px; padding: 14px 16px 4px; }
   .page-client-funds-protection .cfp-policy b { display: block; margin-bottom: 4px; }
   .page-client-funds-protection .cfp-policy div { gap: 0 18px; margin-top: 0; }
-  .page-client-funds-protection .cfp-policy a { display: inline-flex; align-items: center; min-height: 44px; }
   .page-client-funds-protection .cfp-steps { grid-template-columns: 1fr; gap: 14px; padding-left: 20px; }
   .page-client-funds-protection .cfp-steps b { font-size: 16px; }
   .page-client-funds-protection .cfp-steps p { margin-top: 3px; }
