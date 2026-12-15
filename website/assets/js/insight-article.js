@@ -519,10 +519,11 @@ function renderDetail(articleId) {
           </svg>
           <div class="dl-card-main">
             <div class="dl-card-left">
-              <img class="dl-card-icon" src="assets/img/logo-s-app.png?v=20261207" alt="SmartHSB App 图标" width="64" height="64" />
               <div class="dl-card-text">
-                <span class="dl-card-label">新客福利</span>
-                <h4 class="dl-card-title">新客专享，最高可获 <span class="dl-card-amount">$500</span> 赠金</h4>
+                <div class="dl-card-heading">
+                  <span class="dl-card-label">新客福利</span>
+                  <h4 class="dl-card-title">新客专享，最高可获 <span class="dl-card-amount">$500</span> 赠金</h4>
+                </div>
                 <div class="dl-card-sub">一站式交易黄金、指数、外汇、原油等 25 个品种</div>
                 <div class="dl-card-tags">
                   <span class="dl-card-tag">BAPPEBTI 监管</span>

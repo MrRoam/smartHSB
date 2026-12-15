@@ -290,3 +290,10 @@
 - 改动：`insight.css` 的 t136 覆盖规则将 `border-left-color: transparent` 改为 `border-left: 0`；`insight.html` 样式版本 `20261215c` → `20261215d`。
 - 验证：Chrome 1440px 放大截图确认渐变背景与卡片边框贴合，白色空隙消失；`git diff --check` 通过，28 项测试通过。
 - 状态：本地存档未推送。
+
+## 2026-12-15 · insight 文章页下载转化卡压缩
+
+- 用户要求：移除卡片中的 S 图标，优化布局并降低模块高度。
+- 改动：`insight-article.js` 删除 `dl-card-icon`，将「新客福利」标签与标题放入 `.dl-card-heading` 同行；`insight.css` 收紧卡片内边距、标题/金额字号、标签间距、按钮与风险说明留白，并同步移动端；两个页面样式与文章脚本版本更新为 `20261215e`。
+- 验证：Chrome 1440px 与 390px 长截图复核，图标已移除、标题标签同行、卡片高度降低；`git diff --check` 通过，28 项测试通过。
+- 状态：本地存档未推送。
