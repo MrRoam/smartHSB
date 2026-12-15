@@ -1,0 +1,62 @@
+/* The article template shares insight.css. Keep this palette local to the hub. */
+body[data-page="insight"] #main.insight-shell {
+  --bg-page: #f5f7fa;
+  --bg-subtle: #f0f5f9;
+  --text-main: #12263b;
+  --text-secondary: #415368;
+  --text-muted: #596b7c;
+  --border-light: #dce5ed;
+  --brand-blue: #1759b3;
+  --brand-blue-dark: #104789;
+  --brand-blue-soft: #edf4ff;
+  --brand-mint: #007361;
+  --brand-mint-bright: #00795f;
+  --brand-mint-soft: #e8f8f3;
+  --shadow-sm: 0 2px 6px rgb(23 51 80 / 3%);
+  --shadow-md: 0 8px 24px rgb(23 51 80 / 8%);
+
+  .hub-header-card .hub-intro {
+    background: linear-gradient(110deg, #edf5ff, #f6fbff 52%, #e9faf5);
+  }
+  .hub-header-divider { background: var(--border-light); }
+  .hub-header-card .catnav-tab { color: var(--text-secondary); }
+  .hub-header-card .catnav-tab.active { color: var(--brand-mint); }
+  .hub-header-card .catnav-tab.active::after { background: var(--site-fill); }
+  .hub-header-card .catnav-tab:not(.active):hover::after { opacity: 0; }
+  @media (hover:hover) and (pointer:fine) {
+    .hub-header-card .catnav-tab:not(.active):hover { color: var(--brand-mint); }
+    .hub-header-card .catnav-tab:not(.active):hover::after {
+      opacity: 1;
+      background: #92d9c5;
+    }
+  }
+
+  :focus-visible { outline: 3px solid #1e5cd2; outline-offset: 2px; }
+  .catnav-tab:focus-visible { outline-offset: -3px; }
+  .catnav-search-input::placeholder { color: var(--text-muted); }
+  .catnav-search.is-open .catnav-search-input:focus {
+    border-color: var(--brand-blue);
+    box-shadow: 0 0 0 3px rgb(30 92 210 / 15%);
+  }
+  .pager-num.active { background: var(--brand-mint); border-color: var(--brand-mint); }
+  .pager-btn:disabled { color: #657586; }
+  .ticker-up { color: #00795f; }
+  .ticker-down { color: #b42332; }
+
+  .tag-pick { background: var(--brand-mint); color: #fff; }
+  .tag-gold { background: #fff3d8; color: #84500b; }
+  .tag-index { background: #ecf0fc; color: #3f518d; }
+  .tag-fx { background: #e5f2ff; color: #195696; }
+  .tag-oil { background: #e2f6f1; color: #00634f; }
+  .tag-neutral { background: var(--bg-subtle); color: var(--text-secondary); }
+
+  :is(.promo-card, .mobile-sticky-cta) {
+    background: linear-gradient(125deg, #103665, #115371 53%, #00604f);
+    color: #fff;
+
+    .promo-sub, .promo-points, .mobile-offer { color: #e3faf5; }
+    .btn-mint { background: #e0fff4; color: #005649; }
+    .btn-mint:hover { background: #bdf6e5; }
+    .btn-mint:focus-visible { outline-color: #fff; }
+  }
+}
