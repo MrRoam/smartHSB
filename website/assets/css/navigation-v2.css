@@ -195,6 +195,9 @@
 :where(.navigation-complete .dropdown a,.navigation-complete-mobile .mobile-nav-links a)[href$="learn.html"] {
   --nav-menu-icon: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M4 5.5A3.5 3.5 0 0 1 7.5 4H20v15.5H7.5A3.5 3.5 0 0 0 4 23z'/%3E%3Cpath d='M4 5.5V19.5M8 8h8M8 12h7'/%3E%3C/svg%3E");
 }
+:where(.navigation-complete .dropdown a,.navigation-complete-mobile .mobile-nav-links a)[href$="insight.html"] {
+  --nav-menu-icon: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='10.5' cy='10.5' r='7.5'/%3E%3Cpath d='m16 16 5 5M6.5 12l3-3 2 2 3-3'/%3E%3C/svg%3E");
+}
 :where(.navigation-complete .dropdown a,.navigation-complete-mobile .mobile-nav-links a)[href$="download-app.html"] {
   --nav-menu-icon: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Crect x='7' y='2.5' width='10' height='19' rx='2'/%3E%3Cpath d='M10 18.5h4'/%3E%3C/svg%3E");
 }
@@ -403,3 +406,14 @@
 .site-header .market-options li:has(> a) { display: block; padding: 0; }
 .site-header .market-options li:has(> a)::before { display: none; }
 .site-header .market-options li > a { --nav-menu-icon: inherit; }
+
+/* Keep the menu reachable beside the brand and download action on narrow phones. */
+@media (max-width: 380px) {
+  #header .nav-inner .nav-actions { gap: 4px; }
+  #header .nav-inner .nav-actions a.button-outline {
+    min-width: 0;
+    padding-inline: 10px;
+    font-size: 12px;
+  }
+  #header .nav-inner .nav-actions a.button-outline span { display: none; }
+}
