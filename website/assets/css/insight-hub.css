@@ -1,5 +1,6 @@
-/* The article template shares insight.css. Keep this palette local to the hub. */
-body[data-page="insight"] #main.insight-shell {
+/* Shared palette for the Insights hub and article templates. */
+body:is([data-page="insight"], [data-page="insight-article"]) #main.insight-shell {
+  --insight-wash: linear-gradient(110deg, #edf5ff, #f6fbff 52%, #e9faf5);
   --bg-page: #f5f7fa;
   --bg-subtle: #f0f5f9;
   --text-main: #12263b;
@@ -16,7 +17,7 @@ body[data-page="insight"] #main.insight-shell {
   --shadow-md: 0 8px 24px rgb(23 51 80 / 8%);
 
   .hub-header-card .hub-intro {
-    background: linear-gradient(110deg, #edf5ff, #f6fbff 52%, #e9faf5);
+    background: var(--insight-wash);
   }
   .hub-header-divider { background: var(--border-light); }
   .hub-header-card .catnav-tab { color: var(--text-secondary); }
@@ -54,7 +55,7 @@ body[data-page="insight"] #main.insight-shell {
     background: linear-gradient(125deg, #103665, #115371 53%, #00604f);
     color: #fff;
 
-    .promo-sub, .promo-points, .mobile-offer { color: #e3faf5; }
+    .promo-sub, .promo-points, .mobile-offer, #side-symbol-desc { color: #e3faf5; }
     .btn-mint { background: #e0fff4; color: #005649; }
     .btn-mint:hover { background: #bdf6e5; }
     .btn-mint:focus-visible { outline-color: #fff; }

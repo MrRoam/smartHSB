@@ -1,3 +1,30 @@
 #main.insight-shell .modal-backdrop {z-index:10000}
 #main.insight-shell .toast {z-index:10001}
 #main.insight-shell .article-body :is(h2,h3) {scroll-margin-top:106px}
+
+body[data-page="insight-article"] #main.insight-shell {
+  .detail-breadcrumb a { color: var(--brand-blue); }
+  .detail-breadcrumb a:hover { text-decoration: underline; }
+  .eeat-bar, .dl-card { background: var(--insight-wash); }
+  .key-takeaways { background: var(--brand-mint-soft); border-left-color: var(--brand-mint); }
+  .key-takeaways h4 { color: #005649; }
+  .key-takeaways ul, .article-body p, .data-table td { color: #263c50; }
+  .article-body h2 { border-bottom-color: var(--border-light); }
+  .toc-link.active-toc {
+    color: var(--brand-mint);
+    background: var(--brand-mint-soft);
+    border-left-color: var(--brand-mint);
+  }
+  .dl-card::after { background: var(--site-fill); }
+  .dl-card::before { background: none; }
+  .dl-card-label { color: #84500b; background: #fff3d8; }
+  .dl-card-amount {
+    background: none;
+    color: #995409;
+    -webkit-text-fill-color: currentColor;
+  }
+  .dl-card-tag { color: #005f50; }
+  .dl-card-foot { border-top-color: #c7dbdf; color: var(--text-secondary); }
+  .post-nav-card:hover, .fb-btn:hover { border-color: #71b5a7; }
+  .promo-card .insight-outline:focus-visible { outline-color: #fff; }
+}
