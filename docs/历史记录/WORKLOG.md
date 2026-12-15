@@ -276,3 +276,10 @@
 - 方案：新建浅底变体 assets/img/regulators/bank_indonesia_light.svg（仅 .fil-text 改 #18265C，圆徽与描边不变）；xauusd.html 与 xagusd.html 监管条引用改为浅底版。index.html 徽章条背景 #02030b 深色，继续用 dark 版，不受影响。about.html/licenses.html 用 bank_indonesia.png 未动。
 - 验证：引用范围核对（light 仅金银两页、dark 仅 index）；回归 28/28；git diff --check 通过；Chrome 截图确认文字深蓝清晰可读。
 - 状态：本地存档未推送。
+
+## 2026-12-15 · insight 页图标适配与页头调整
+
+- 用户要求：insight.html 中按背景切换 LOGO 形态；深色底只显示 S 图标，浅色底使用蓝底图标；调整截图标出的页头标题区域。
+- 改动：首页与分类页标题前统一加入 30px 蓝底 S 图标，分类标题保留 `<span id="cat-h1">` 供脚本写入；侧边 APP 推广卡与移动端固定 CTA 改用 `logo-s-mark.png`（透明底 S 图标）；`.promo-logo` 去白底并改为 contain；`insight.css` 引用版本 `20261215b` → `20261215c`。导航与页脚为浅色背景，保持蓝底图标不变。
+- 验证：Chrome 1440px 首页、分类页 `#gold` 与 390px 截图确认三类场景图标正确；分类动态标题未被脚本覆盖；`git diff --check` 通过。
+- 状态：本地存档未推送。
