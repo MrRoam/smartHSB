@@ -704,6 +704,7 @@ const index = cards.indexOf(card);
 document.querySelectorAll(".post-nav-card").forEach((a,i) => {
   const item = cards[(Math.max(index,0) + (i ? 1 : -1) + cards.length) % cards.length];
   a.href = "insight-article.html?id=" + item.id;
+  a.querySelector(".post-nav-thumb").src = COVER_IMGS[item.cover];
   a.querySelector("h4").textContent = item.title;
   const badge = a.querySelector(".tag-pill");
   badge.className = "tag-pill " + CATEGORY_META[item.cat].tagClass;

@@ -1731,6 +1731,8 @@
 
     .post-nav-thumb {
       width: 92px;
+      height: auto;
+      object-fit: cover;
       aspect-ratio: 16 / 9;
       flex-shrink: 0;
       border-radius: var(--radius-sm);
