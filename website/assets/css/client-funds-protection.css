@@ -30,8 +30,7 @@
 .page-client-funds-protection .cfp-policy p { margin: 0; }
 .page-client-funds-protection .cfp-policy div { display: flex; flex-wrap: wrap; gap: 12px 24px; margin-top: 12px; }
 .cfp-policy button { padding: 0; border: 0; background: none; font: inherit; cursor: pointer; }
-.page-client-funds-protection .cfp-policy :is(a,button):not([hidden]),
-.page-client-funds-protection .cfp-source-link {
+.page-client-funds-protection .cfp-policy :is(a,button):not([hidden]) {
   display: inline-flex;
   align-items: center;
   min-height: 44px;
@@ -65,8 +64,28 @@ html:has(.cfp-dialog[open]) { overflow: hidden; }
 }
 .cfp-dialog-head h2 { font-size: clamp(17px, 3vw, 24px); line-height: 1.4; }
 .cfp-dialog-head form { flex: none; }
-.cfp-dialog iframe { flex: 1; min-height: 0; width: 100%; border: 0; }
-.cfp-source-link { justify-content: center; border-top: 1px solid var(--site-line); font-size: 14px; }
+.cfp-terms {
+  padding: 18px clamp(14px, 3vw, 26px) 24px;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  font-size: 15px;
+  line-height: 1.75;
+  color: #344f56;
+  overflow-wrap: anywhere;
+}
+.cfp-terms:focus-visible { outline: 2px solid #00736b; outline-offset: -3px; }
+.cfp-terms h3 { margin: 0 0 10px; color: #11474f; font-size: 17px; line-height: 1.5; }
+.cfp-terms h3:not(:first-child) { margin-top: 20px; padding-top: 18px; border-top: 1px solid var(--site-line); }
+.cfp-terms dl { display: grid; grid-template-columns: auto 1fr; gap: 8px 14px; margin: 0; }
+.cfp-terms dt, .cfp-terms strong { color: #00685e; font-weight: 600; }
+.cfp-terms dd, .cfp-terms p { margin: 0; }
+.cfp-terms ol { list-style: decimal; margin: 0; padding-left: 1.6em; }
+.cfp-terms li::marker { color: #00685e; font-weight: 600; }
+.cfp-terms :is(li + li, p + p, p + ol, ol + p) { margin-top: 8px; }
+@media (max-width: 480px) {
+  .cfp-terms dl { display: block; }
+  .cfp-terms dd + dt { margin-top: 8px; }
+}
 .page-client-funds-protection .cfp-steps { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 28px; padding-left: 24px; }
 .page-client-funds-protection .cfp-steps li { padding-left: 5px; color: #00736b; }
 .page-client-funds-protection .cfp-steps b { color: #163d47; font-size: 17px; }
