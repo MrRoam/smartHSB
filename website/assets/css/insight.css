@@ -1666,7 +1666,7 @@
       transition: var(--transition);
       white-space: nowrap;
       position: relative;
-      top: 6px;
+      top: 16px;
     }
 
     .dl-card-btn:hover {
