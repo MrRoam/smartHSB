@@ -542,7 +542,6 @@ function renderDetail(articleId) {
 
   bodyEl.innerHTML = htmlParts.join("");
 
-  document.getElementById("closing-cta-title").textContent = `继续在 SmartHSB 跟踪 ${art.symbol} 与多品种动态`;
   document.getElementById("side-symbol-title").textContent = `${art.symbol} 交易与行情`;
   document.getElementById("side-symbol-desc").textContent = `在 SmartHSB 查看 ${art.symbol} 实时报价、设定价格提醒，并在模拟环境中验证区间突破与止损逻辑。`;
 
