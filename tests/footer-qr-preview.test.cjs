@@ -33,7 +33,11 @@ test('footer QR placeholders consistently invite visitors to scan for download',
 
   for (const page of pages) {
     const source = read(page);
-    assert.match(source, /class="dl-qr"[\s\S]*?<span>扫码下载<\/span>/, page);
+    if (source.includes('class="app-download-qr app-download-qr--compact"')) {
+      assert.match(source, /alt="下载渠道二维码"/, page);
+    } else {
+      assert.match(source, /class="dl-qr"[\s\S]*?<span>扫码下载<\/span>/, page);
+    }
     assert.doesNotMatch(source, /<span>待上线<\/span>/, page);
   }
 });

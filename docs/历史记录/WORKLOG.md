@@ -320,3 +320,12 @@
 - 改动：`insight-article.html` 删除 `.desktop-toc-card`、`.mobile-toc-box`、`.author-credibility-section`、`#fb-no`；`insight-article.js` 同步移除目录构建/高亮/折叠逻辑、bio 与参考资料字段赋值、fb-no 状态切换；脚本版本 `20261215e` → `20261230a`。头部作者/审核信息条与「👍 有帮助」「🔗 复制链接」按钮保留。
 - 验证：DOM 探针确认三处 absent 且正文正常渲染；23 处 `getElementById` 引用全部存在；`node --check` 通过；Chrome 1440px 与 390px 截图复核；28 项测试通过，`git diff --check` 通过。
 - 状态：本地存档未推送。
+
+## 2026-12-30 · insight 页脚替换为最新官网版本
+
+- 用户要求：按 https://www.adxpm99.com/zh/education/learning-center 的官网页脚截图，替换 `insight.html` 底部全部内容。
+- 改动：抓取最新官网 footer HTML，本地化全部 `/zh/...` 链接与 `/assets/...` 图片；新版包含 6 列导航（市场 4 项、交易 5 项、平台 3 项、工具 4 项、学习与支持 4 项、关于 SmartHSB 3 项）、下载 APP 行（App Store / Google Play 中文徽标与二维码）、大字标、监管与合规（BAPPEBTI 2 项、BI 28/108/DPPK/Srt/B、OJK、ICDX、ICH、ASPEBTINDO）、新版风险提示与底部版权（仅隐私政策与条款与条件）。
+- 新增资源：`assets/img/platform/store-badges/app-store-zh-CN.png`、`google-play-zh-CN.png`、`assets/img/qr/qr_googleplay_latest.png`；`insight.css` 追加仅限 `body[data-page="insight"]` 的页脚覆盖样式，版本 `20261215g` → `20261230a`。移除 `#motion-toggle` 后 `subpages.js` 仍容错且无报错，动效类正常。
+- 测试配套：`tests/footer-qr-preview.test.cjs` 增加新版 `app-download-qr` 结构（含「下载渠道二维码」alt）的等效断言。
+- 验证：Chrome 1440px 桌面与 390px 移动端渲染对比截图；DOM 测量移动端无横向溢出，页脚图片全部加载；`node --check`、28 项测试、`git diff --check` 通过。
+- 状态：本地存档未推送。
