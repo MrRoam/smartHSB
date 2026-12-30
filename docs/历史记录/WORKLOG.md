@@ -329,3 +329,10 @@
 - 测试配套：`tests/footer-qr-preview.test.cjs` 增加新版 `app-download-qr` 结构（含「下载渠道二维码」alt）的等效断言。
 - 验证：Chrome 1440px 桌面与 390px 移动端渲染对比截图；DOM 测量移动端无横向溢出，页脚图片全部加载；`node --check`、28 项测试、`git diff --check` 通过。
 - 状态：本地存档未推送。
+
+## 2026-12-30 · insight 文章子页同步新版页脚
+
+- 用户反馈：上一轮只替换了 `insight.html` 页脚，文章子页 `insight-article.html` 未同步。
+- 改动：将 `insight.html` 新版页脚完整复制到 `insight-article.html`；`insight.css` 中 14 条页脚覆盖规则的选择器由 `body[data-page="insight"]` 改为 `body.page-insight`（两页均带 `page-insight` 类），子页样式版本 `20261215g` → `20261230a`。
+- 验证：两页 footer 字符串完全一致（4438 字符）；本地链接与图片全部存在；DOM 探针确认桌面 6 列、390px 内容宽度下所有页脚块位于 20–370px 内、无横向溢出、图片加载完整、无脚本报错；28 项测试与 `git diff --check` 通过。注：Chrome headless `--window-size=390` 实际内宽为 526px，直接截图会被裁边，故移动端以 iframe 精确视口测量为准。
+- 状态：本地存档未推送。

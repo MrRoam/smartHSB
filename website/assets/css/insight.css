@@ -2661,14 +2661,14 @@ body.motion-off #main.insight-shell * {transition:none}
     }
 
 /* 2026-12-30 最新官网页脚适配（仅 insight.html） */
-body[data-page="insight"] .site-footer .footer-links {
+body.page-insight .site-footer .footer-links {
   grid-template-columns: repeat(6, minmax(0, 1fr));
   gap: 30px 24px;
   margin: 50px 0 28px;
 }
-body[data-page="insight"] .site-footer .footer-links > div { min-width: 0; }
-body[data-page="insight"] .site-footer .footer-links a { overflow-wrap: anywhere; max-width: 100%; }
-body[data-page="insight"] .site-footer .footer-download {
+body.page-insight .site-footer .footer-links > div { min-width: 0; }
+body.page-insight .site-footer .footer-links a { overflow-wrap: anywhere; max-width: 100%; }
+body.page-insight .site-footer .footer-download {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
@@ -2676,18 +2676,18 @@ body[data-page="insight"] .site-footer .footer-download {
   border-top: 1px solid var(--line);
   padding: 24px 0 32px;
 }
-body[data-page="insight"] .site-footer .footer-download h3 {
+body.page-insight .site-footer .footer-download h3 {
   margin: 0;
   font-size: 14px;
   font-weight: 500;
 }
-body[data-page="insight"] .site-footer .footer-store-buttons {
+body.page-insight .site-footer .footer-store-buttons {
   display: flex;
   flex-wrap: wrap;
   align-items: flex-start;
   gap: 12px;
 }
-body[data-page="insight"] .site-footer .footer-download .store-btn {
+body.page-insight .site-footer .footer-download .store-btn {
   width: 173.33px;
   height: 52px;
   padding: 0;
@@ -2697,28 +2697,28 @@ body[data-page="insight"] .site-footer .footer-download .store-btn {
   overflow: hidden;
   display: block;
 }
-body[data-page="insight"] .site-footer .footer-download .store-btn img {
+body.page-insight .site-footer .footer-download .store-btn img {
   width: 100%;
   height: auto;
   display: block;
 }
-body[data-page="insight"] .site-footer .app-download-qr a {
+body.page-insight .site-footer .app-download-qr a {
   display: block;
   width: 52px;
   height: 52px;
   border-radius: 6px;
   overflow: hidden;
 }
-body[data-page="insight"] .site-footer .app-download-qr img {
+body.page-insight .site-footer .app-download-qr img {
   width: 100%;
   height: 100%;
   display: block;
 }
-body[data-page="insight"] .site-footer .app-download-qr__preview { display: none; }
+body.page-insight .site-footer .app-download-qr__preview { display: none; }
 @media (max-width: 1100px) {
-  body[data-page="insight"] .site-footer .footer-links { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  body.page-insight .site-footer .footer-links { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 }
 @media (max-width: 600px) {
-  body[data-page="insight"] .site-footer .footer-links { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px 20px; }
-  body[data-page="insight"] .site-footer .app-download-qr { display: none; }
+  body.page-insight .site-footer .footer-links { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px 20px; }
+  body.page-insight .site-footer .app-download-qr { display: none; }
 }
