@@ -104,63 +104,7 @@
               <ul id="detail-takeaways"></ul>
             </div>
 
-            <div class="mobile-toc-box">
-              <div class="toc-head" role="button" tabindex="0" aria-expanded="false" onkeydown="if(event.key==='Enter' || event.key===' '){event.preventDefault(); this.click()}" onclick="toggleMobileToc()">
-                <span>📑 文章目录（H2 / H3）</span>
-                <span id="mobile-toc-icon" style="font-size:12px; color:var(--brand-blue);">展开 ▼</span>
-              </div>
-              <ul id="mobile-toc-list" class="hier-toc-list mobile-toc-list collapsed"></ul>
-            </div>
-
             <div id="detail-body" class="article-body"></div>
-
-            <section class="author-credibility-section" aria-label="作者背景、审核职责与参考资料">
-              <div class="cred-section-head">
-                <h3 class="cred-section-title">作者背景、研究复核与参考资料</h3>
-                <span class="cred-audit-pill">作者与审核信息为示例</span>
-              </div>
-
-              <div class="bio-cards-grid">
-                <div class="bio-card">
-                  <div class="bio-card-top">
-                    <div id="bio-author-avatar" class="avatar-circle">李</div>
-                    <div>
-                      <div style="display:flex; align-items:center; gap:6px; flex-wrap:wrap;">
-                        <span id="bio-author-name" class="bio-name">李明轩</span>
-                        <span class="bio-role-tag">撰稿作者</span>
-                      </div>
-                      <div id="bio-author-role" class="bio-title-line">资深大宗商品分析师</div>
-                    </div>
-                  </div>
-                  <p id="bio-author-desc" class="bio-desc"></p>
-                </div>
-
-                <div class="bio-card">
-                  <div class="bio-card-top">
-                    <div id="bio-reviewer-avatar" class="avatar-circle reviewer">审</div>
-                    <div>
-                      <div style="display:flex; align-items:center; gap:6px; flex-wrap:wrap;">
-                        <span id="bio-reviewer-name" class="bio-name">陈致远</span>
-                        <span class="bio-role-tag reviewer">审核职责</span>
-                      </div>
-                      <div id="bio-reviewer-role" class="bio-title-line">SmartHSB 合规与研究复核</div>
-                    </div>
-                  </div>
-                  <p id="bio-reviewer-desc" class="bio-desc"></p>
-                </div>
-              </div>
-
-              <div class="references-box">
-                <div style="font-size:13.5px; font-weight:800; color:var(--text-main);">参考资料与数据来源</div>
-                <ul id="detail-references-list" class="ref-list"></ul>
-              </div>
-
-              <div class="revision-meta-strip">
-                <span>首次发布：<strong id="rev-pub-date">2026-12-08</strong></span>
-                <span>最近审核/更新：<strong id="rev-mod-date">2026-12-09</strong></span>
-                <span>复核机制示例：<strong>双人交叉核查（市场数据 + 合规边界）</strong></span>
-              </div>
-            </section>
 
             <div class="feedback-bar">
               <div>
@@ -169,7 +113,6 @@
               </div>
               <div class="feedback-btns">
                 <button id="fb-yes" class="fb-btn" onclick="voteFeedback('yes')">👍 有帮助</button>
-                <button id="fb-no" class="fb-btn" onclick="voteFeedback('no')">👎 需补充</button>
                 <button class="fb-btn" onclick="copyShareLink()">🔗 复制链接</button>
               </div>
             </div>
@@ -223,14 +166,6 @@
         </div>
 
         <aside class="sidebar-sticky">
-          <div class="side-card desktop-toc-card">
-            <div class="panel-header" style="margin-bottom:4px; padding-bottom:8px;">
-              <div class="panel-title">📑 文章目录</div>
-              <button id="desktop-toc-toggle-btn" onclick="toggleDesktopToc()" style="font-size:12px; font-weight:700; color:var(--brand-blue);">收起 ▲</button>
-            </div>
-            <ul id="desktop-toc-list" class="hier-toc-list" style="margin-top:4px; padding-top:8px;"></ul>
-          </div>
-
           <div class="side-card promo-card">
             <div class="promo-top">
               <div class="promo-logo">
@@ -296,6 +231,6 @@
 <script src="assets/js/subpages.js?v=567af016de"></script><script src="assets/js/navigation-v2.js?v=58f8897df1"></script><script src="assets/js/btn-motion.js?v=3da970b417"></script><script defer src="assets/js/site-motion.js?v=8f2c43daf1"></script><script src="assets/js/hero-ticker.js?v=c6638338a5"></script>
 <script src="assets/js/pop-in.js?v=4d0342fd0d"></script><script src="assets/js/slide-in.js?v=7f846fd426"></script><script src="assets/js/type-in.js?v=495e88f6e6"></script><script src="assets/js/cookie-consent.js?v=1"></script>
 <script src="assets/js/insight-data.js?v=20261215b"></script>
-<script src="assets/js/insight-article.js?v=20261215e"></script>
+<script src="assets/js/insight-article.js?v=20261230a"></script>
 </body>
 </html>

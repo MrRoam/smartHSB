@@ -313,3 +313,10 @@
 - 全站核对：深色容器（侧边卡、移动 CTA）均为 `logo-s-mark.png`，标题/导航/页脚浅底保持 `logo-s-app.png`；无其他同类遗漏。
 - 验证：Chrome 1440px 与 390px 截图确认图标与按钮位置；`git diff --check` 通过，28 项测试通过。
 - 状态：本地存档未推送。
+
+## 2026-12-30 · insight 文章子页删除目录、作者复核区和需补充按钮
+
+- 用户要求：删除 `insight.html` 子页中的「文章目录」、「作者背景、研究复核与参考资料」两块内容，以及反馈栏中的「👎 需补充」按钮。
+- 改动：`insight-article.html` 删除 `.desktop-toc-card`、`.mobile-toc-box`、`.author-credibility-section`、`#fb-no`；`insight-article.js` 同步移除目录构建/高亮/折叠逻辑、bio 与参考资料字段赋值、fb-no 状态切换；脚本版本 `20261215e` → `20261230a`。头部作者/审核信息条与「👍 有帮助」「🔗 复制链接」按钮保留。
+- 验证：DOM 探针确认三处 absent 且正文正常渲染；23 处 `getElementById` 引用全部存在；`node --check` 通过；Chrome 1440px 与 390px 截图复核；28 项测试通过，`git diff --check` 通过。
+- 状态：本地存档未推送。
