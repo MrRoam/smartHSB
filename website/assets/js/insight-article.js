@@ -378,8 +378,24 @@ let state = {
   sort: "latest",
   search: "",
   currentArticleId: "gold-1",
-  feedback: {}
+  feedback: {},
+  desktopTocCollapsed: false,
+  mobileTocCollapsed: true
 };
+function scrollToHeading(targetId) {
+  const el = document.getElementById(targetId);
+  if (!el) return;
+  const topOffset = 106;
+  const y = el.getBoundingClientRect().top + window.pageYOffset - topOffset;
+  window.scrollTo({ top: Math.max(0, y), behavior: document.body.classList.contains("motion-off") || matchMedia("(prefers-reduced-motion: reduce)").matches ? "instant" : "smooth"  });
+  highlightTocTarget(targetId);
+}
+
+function highlightTocTarget(activeId) {
+  document.querySelectorAll(".toc-link").forEach((link) => {
+    link.classList.toggle("active-toc", link.dataset.target === activeId);
+  });
+}
 
 function renderDetail(articleId) {
   const art = ARTICLES.find((a) => a.id === articleId) || ARTICLES[0];
@@ -408,6 +424,36 @@ function renderDetail(articleId) {
   document.getElementById("detail-mod-date").textContent = art.date;
 
   document.getElementById("detail-takeaways").innerHTML = art.takeaways.map((t) => `<li>${t}</li>`).join("");
+
+  const tocEntries = [];
+  art.sections.forEach((s) => {
+    tocEntries.push({ id: s.id, label: s.h2, level: 2 });
+    if (s.h3s && s.h3s.length > 0) {
+      s.h3s.forEach((sub) => {
+        tocEntries.push({ id: sub.id, label: sub.h3, level: 3 });
+      });
+    }
+  });
+
+  const tocItemsHtml = tocEntries
+    .map(
+      (entry) => `
+      <li class="${entry.level === 3 ? "toc-item-h3" : "toc-item-h2"}">
+        <a href="#${entry.id}" class="toc-link" data-target="${entry.id}" onclick="event.preventDefault(); scrollToHeading('${entry.id}');">${entry.label}</a>
+      </li>
+    `
+    )
+    .join("");
+
+  document.getElementById("desktop-toc-list").innerHTML = tocItemsHtml;
+  document.getElementById("mobile-toc-list").innerHTML = tocItemsHtml;
+
+  state.mobileTocCollapsed = true;
+  document.getElementById("mobile-toc-list").classList.add("collapsed");
+  document.getElementById("mobile-toc-icon").textContent = "展开 ▼";
+
+  document.getElementById("desktop-toc-list").classList.toggle("collapsed", state.desktopTocCollapsed);
+  document.getElementById("desktop-toc-toggle-btn").textContent = state.desktopTocCollapsed ? "展开 ▼" : "收起 ▲";
 
   const metricsHtml = (art.pulseMetrics || [])
     .map((m) => `<span class="pulse-metric-item">${m}</span>`)
@@ -500,7 +546,40 @@ function renderDetail(articleId) {
     )
     .join("");
 
+  if (tocEntries.length > 0) {
+    highlightTocTarget(tocEntries[0].id);
+  }
 }
+
+function toggleDesktopToc() {
+  state.desktopTocCollapsed = !state.desktopTocCollapsed;
+  document.getElementById("desktop-toc-list").classList.toggle("collapsed", state.desktopTocCollapsed);
+  document.getElementById("desktop-toc-toggle-btn").textContent = state.desktopTocCollapsed ? "展开 ▼" : "收起 ▲";
+}
+
+function toggleMobileToc() {
+  state.mobileTocCollapsed = !state.mobileTocCollapsed;
+  document.querySelector(".mobile-toc-box .toc-head").setAttribute("aria-expanded", !state.mobileTocCollapsed);
+  document.getElementById("mobile-toc-list").classList.toggle("collapsed", state.mobileTocCollapsed);
+  document.getElementById("mobile-toc-icon").textContent = state.mobileTocCollapsed ? "展开 ▼" : "收起 ▲";
+}
+
+window.addEventListener("scroll", () => {
+  if (state.view !== "detail") return;
+  const headings = Array.from(document.querySelectorAll(".article-body h2, .article-body h3"));
+  if (headings.length === 0) return;
+
+  let activeHeading = headings[0];
+  for (const h of headings) {
+    const rect = h.getBoundingClientRect();
+    if (rect.top <= 110) {
+      activeHeading = h;
+    } else {
+      break;
+    }
+  }
+  highlightTocTarget(activeHeading.id);
+}, { passive: true });
 
 function voteFeedback(type) {
   state.feedback[state.currentArticleId] = type;

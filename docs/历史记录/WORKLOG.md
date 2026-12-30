@@ -336,3 +336,10 @@
 - 改动：将 `insight.html` 新版页脚完整复制到 `insight-article.html`；`insight.css` 中 14 条页脚覆盖规则的选择器由 `body[data-page="insight"]` 改为 `body.page-insight`（两页均带 `page-insight` 类），子页样式版本 `20261215g` → `20261230a`。
 - 验证：两页 footer 字符串完全一致（4438 字符）；本地链接与图片全部存在；DOM 探针确认桌面 6 列、390px 内容宽度下所有页脚块位于 20–370px 内、无横向溢出、图片加载完整、无脚本报错；28 项测试与 `git diff --check` 通过。注：Chrome headless `--window-size=390` 实际内宽为 526px，直接截图会被裁边，故移动端以 iframe 精确视口测量为准。
 - 状态：本地存档未推送。
+
+## 2026-12-30 · insight 文章子页恢复文章目录
+
+- 用户要求：把上一次删除的「文章目录」加回，放到原来的位置（截图为桌面侧栏目录卡片）。
+- 改动：从 `.workbuddy/work/insight-20261230/insight-article.html.bak` 与 `insight-article.js.bak` 精确还原 `.desktop-toc-card`（侧栏顶部、推广卡上方）、`.mobile-toc-box`（核心阅读要点之后、正文之前），以及 `scrollToHeading`、`highlightTocTarget`、`tocEntries` / `tocItemsHtml` 渲染、`toggleDesktopToc`、`toggleMobileToc` 与滚动高亮监听；CSS 目录样式未删，无需改动。新版页脚、深色底 S 标、紧凑下载卡与按钮居中均保留；「作者背景、研究复核与参考资料」和「👎 需补充」按钮仍保持删除。脚本版本 `20261230a` → `20261230b`。
+- 验证：DOM 探针确认桌面目录 8 条 H2/H3 正常渲染、首项 `active-toc`、按钮「收起 ▲」；Chrome 1440px 截图确认目录卡片位于侧栏原位、层级缩进与高亮与用户截图一致；`node --check`、28 项测试与 `git diff --check` 通过。
+- 状态：本地存档未推送。

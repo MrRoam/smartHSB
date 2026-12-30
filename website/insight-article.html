@@ -104,6 +104,14 @@
               <ul id="detail-takeaways"></ul>
             </div>
 
+            <div class="mobile-toc-box">
+              <div class="toc-head" role="button" tabindex="0" aria-expanded="false" onkeydown="if(event.key==='Enter' || event.key===' '){event.preventDefault(); this.click()}" onclick="toggleMobileToc()">
+                <span>📑 文章目录（H2 / H3）</span>
+                <span id="mobile-toc-icon" style="font-size:12px; color:var(--brand-blue);">展开 ▼</span>
+              </div>
+              <ul id="mobile-toc-list" class="hier-toc-list mobile-toc-list collapsed"></ul>
+            </div>
+
             <div id="detail-body" class="article-body"></div>
 
             <div class="feedback-bar">
@@ -166,6 +174,14 @@
         </div>
 
         <aside class="sidebar-sticky">
+          <div class="side-card desktop-toc-card">
+            <div class="panel-header" style="margin-bottom:4px; padding-bottom:8px;">
+              <div class="panel-title">📑 文章目录</div>
+              <button id="desktop-toc-toggle-btn" onclick="toggleDesktopToc()" style="font-size:12px; font-weight:700; color:var(--brand-blue);">收起 ▲</button>
+            </div>
+            <ul id="desktop-toc-list" class="hier-toc-list" style="margin-top:4px; padding-top:8px;"></ul>
+          </div>
+
           <div class="side-card promo-card">
             <div class="promo-top">
               <div class="promo-logo">
@@ -333,6 +349,6 @@
 <script src="assets/js/subpages.js?v=567af016de"></script><script src="assets/js/navigation-v2.js?v=58f8897df1"></script><script src="assets/js/btn-motion.js?v=3da970b417"></script><script defer src="assets/js/site-motion.js?v=8f2c43daf1"></script><script src="assets/js/hero-ticker.js?v=c6638338a5"></script>
 <script src="assets/js/pop-in.js?v=4d0342fd0d"></script><script src="assets/js/slide-in.js?v=7f846fd426"></script><script src="assets/js/type-in.js?v=495e88f6e6"></script><script src="assets/js/cookie-consent.js?v=1"></script>
 <script src="assets/js/insight-data.js?v=20261215b"></script>
-<script src="assets/js/insight-article.js?v=20261230a"></script>
+<script src="assets/js/insight-article.js?v=20261230b"></script>
 </body>
 </html>
